@@ -34,7 +34,7 @@
     "name": "유혁상",
     "alternateName": "You Hyuk Sang",
     "jobTitle": "AI CREATOR · 기업 AI 교육 강사",
-    "description": "삼성전기 전 임직원(약 7,000명) 4개월 AI 교육, 삼성전자·삼성생명·삼성화재·삼성물산·포스코 임직원 대상 생성형 AI 실무 교육 및 임원 튜터링. 예술창작집단 신사임당 부대표.",
+    "description": "삼성전기 전 임직원(약 7,000명) 4개월 AI 교육, 삼성전자·삼성생명·삼성화재·삼성물산·포스코 임직원 대상 생성형 AI 실무 교육 및 임원 튜터링. 예술창작집단 신사임당 대표.",
     "email": "mailto:dbgurtkd@nate.com",
     "sameAs": [
       "https://instagram.com/hyuk_sang_",
@@ -459,49 +459,6 @@
     .step p{margin-top:8px;font-size:.86rem;color:var(--muted);line-height:1.75;word-break:keep-all}
 
     /* ============================================================
-       Mini lesson
-       ============================================================ */
-    .lesson{
-      margin-top:40px;border:1px solid var(--line);border-radius:var(--r);
-      background:var(--white);overflow:hidden;
-    }
-    .lesson-head{
-      display:flex;align-items:flex-start;justify-content:space-between;gap:24px;
-      padding:26px 28px;flex-wrap:wrap;
-      border-bottom:1px solid var(--line-soft);
-    }
-    .lesson-head h3{font-family:var(--serif);font-size:1.2rem;font-weight:500;color:var(--ink);letter-spacing:-0.025em}
-    .lesson-head p{margin-top:8px;font-size:.88rem;color:var(--muted)}
-    .tabs{display:inline-flex;border:1px solid var(--line);border-radius:100px;padding:3px;background:var(--paper)}
-    .tab{
-      padding:7px 18px;border-radius:100px;font-size:.82rem;color:var(--muted);
-      transition:all .22s var(--ease);
-    }
-    .tab.on{background:var(--ink);color:var(--paper);font-weight:600}
-    .lesson-screen{
-      background:#101318;color:#E9E7E1;
-      padding:34px 30px;min-height:158px;
-      font-family:var(--mono);font-size:.9rem;line-height:1.85;
-      position:relative;display:flex;flex-direction:column;justify-content:center;
-    }
-    .lesson-screen::before{
-      content:"PROMPT";position:absolute;top:16px;left:30px;
-      font-family:var(--sans);font-size:.62rem;letter-spacing:.24em;color:rgba(233,231,225,.35);
-    }
-    .lesson-screen .pre{color:#7FB2FF;font-family:var(--mono);margin-right:8px;opacity:.8}
-    #lessonText{white-space:pre-wrap;word-break:keep-all;tab-size:2}
-    .caret{display:inline-block;width:7px;height:1.05em;background:#7FB2FF;vertical-align:-2px;margin-left:2px;animation:blink 1s steps(2) infinite}
-    @keyframes blink{50%{opacity:0}}
-    .lesson-foot{
-      display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;
-      padding:18px 28px;border-top:1px solid var(--line-soft);
-    }
-    .points{display:flex;flex-wrap:wrap;gap:7px;opacity:0;transform:translateY(4px);transition:opacity .4s var(--ease),transform .4s var(--ease)}
-    .points.show{opacity:1;transform:none}
-    .points .chip{font-size:.74rem;padding:5px 10px;background:var(--paper)}
-    .lesson-foot .hint{font-size:.78rem;color:var(--muted)}
-
-    /* ============================================================
        Highlights
        ============================================================ */
     .hl-grid{
@@ -924,7 +881,6 @@
     @media (prefers-reduced-motion:reduce){.rv{transition:none}}
     @media (prefers-reduced-motion:reduce){
       .rv{opacity:1;transform:none;transition:none}
-      .caret{animation:none}
     }
 
     /* ============================================================
@@ -1216,13 +1172,13 @@
       transform:scale(0);animation:ripple .62s var(--ease) forwards;pointer-events:none;z-index:3;
     }
     @keyframes ripple{to{transform:scale(2.6);opacity:0}}
-    .filter-btn,.ctab,.tab,.ask,.contact-row,.program .ask{position:relative;overflow:hidden}
+    .filter-btn,.ctab,.ask,.contact-row,.program .ask{position:relative;overflow:hidden}
     @media (prefers-reduced-motion:reduce){.ripple{display:none}}
 
     @media (hover:none){
       .hl-media .zoom-eyebrow{opacity:1}
       .btn:active{transform:scale(.975)}
-      .filter-btn:active,.ctab:active,.tab:active{transform:scale(.96)}
+      .filter-btn:active,.ctab:active{transform:scale(.96)}
       .client:active{color:var(--accent)}
       .program:active,.skill:active{transform:scale(.995)}
       .poster-thumb:active{transform:scale(.985)}
@@ -1313,10 +1269,6 @@
       .program-grid{grid-template-columns:1fr}
       .program{padding:24px 22px}
       .program dl{grid-template-columns:56px 1fr}
-      .lesson-head{padding:22px}
-      .lesson-screen{padding:30px 22px;font-size:.82rem}
-      .lesson-screen::before{left:22px}
-      .lesson-foot{padding:16px 22px}
       .hl-grid{grid-template-columns:1fr;gap:14px}
       .hl.feature{grid-column:span 1}
       .posters{grid-template-columns:1fr 1fr;gap:12px}
@@ -1529,7 +1481,7 @@
       .g-pad button{height:42px}
     }
   </style>
-  <noscript><style>.rv{opacity:1 !important;transform:none !important}.points{opacity:1 !important;transform:none !important}</style></noscript>
+  <noscript><style>.rv{opacity:1 !important;transform:none !important}</style></noscript>
 </head>
 <body>
   <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -1826,39 +1778,10 @@
       </div>
     </section>
 
-    <!-- ================= MINI LESSON ================= -->
-    <section class="section" id="lesson">
-      <div class="wrap">
-        <p class="eyebrow"><span class="idx">05</span> Mini Lesson</p>
-        <h2 class="h2">1분 맛보기 — 같은 일, 다른 결과</h2>
-        <div class="lesson rv">
-          <div class="lesson-head">
-            <div>
-              <h3>프롬프트 고도화, 1분 맛보기</h3>
-              <p>같은 일을 시켜도 요청하는 방식에 따라 결과가 달라집니다.</p>
-            </div>
-            <div class="tabs" role="group" aria-label="프롬프트 비교">
-              <button class="tab on" type="button" data-lesson="before" aria-pressed="true">Before</button>
-              <button class="tab" type="button" data-lesson="after" aria-pressed="false">After</button>
-            </div>
-          </div>
-          <div class="lesson-screen">
-            <span><span class="pre">&gt;</span><span id="lessonText">회의록 요약해줘.</span><span class="caret" aria-hidden="true"></span></span>
-          </div>
-          <div class="lesson-foot">
-            <div class="points" id="points">
-              <span class="chip">역할 지정</span><span class="chip">독자와 목적</span><span class="chip">출력 형식</span><span class="chip">추측 금지 조건</span>
-            </div>
-            <span class="hint">Before / After 를 눌러 비교해 보세요</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- ================= VIBE CODING ================= -->
     <section class="section" id="vibe">
       <div class="wrap">
-        <p class="eyebrow"><span class="idx">06</span> Live Build</p>
+        <p class="eyebrow"><span class="idx">05</span> Live Build</p>
         <h2 class="h2">말로 시켜서 5분 만에 만드는 웹앱</h2>
         <p class="h2-sub">코딩 없이 프롬프트로 만든 미니 게임입니다. 강의 현장에서 쓰는 그대로 — 아래에서 바로 한 판 해보세요.</p>
 
@@ -1921,7 +1844,7 @@
     <!-- ================= HIGHLIGHTS ================= -->
     <section class="section" id="highlights">
       <div class="wrap">
-        <p class="eyebrow"><span class="idx">07</span> Highlights</p>
+        <p class="eyebrow"><span class="idx">06</span> Highlights</p>
         <h2 class="h2">현장에서 만든 결과</h2>
         <p class="h2-sub">기업 교육의 현장과, AI로 만든 축제·공연의 기록입니다. 이미지를 누르면 크게 볼 수 있습니다.</p>
 
@@ -1990,7 +1913,7 @@
 
           <article class="hl third rv tiltable" id="hl-festival">
             <div class="hl-media">
-              <img src="./assets/festival-scene.jpg" alt="제3회 술술 풀리는 A.I 축제 현장 — 부대표 유혁상" width="1680" height="945" loading="lazy" data-zoom data-cap="제3회 술술 풀리는 A.I 축제 · 예술창작집단 신사임당" />
+              <img src="./assets/festival-scene.jpg" alt="제3회 술술 풀리는 A.I 축제 현장 — 대표 유혁상" width="1680" height="945" loading="lazy" data-zoom data-cap="제3회 술술 풀리는 A.I 축제 · 예술창작집단 신사임당" />
             </div>
             <div class="hl-body">
               <h3>술술 풀리는 A.I 축제</h3>
@@ -2018,14 +1941,14 @@
           <article class="hl third rv" id="hl-sinsa">
             <div class="hl-panel">
               <span class="panel-kicker">예술창작집단 신사임당</span>
-              <span class="panel-big">부대표<br>5년차</span>
+              <span class="panel-big">대표<br>5년차</span>
               <span class="panel-sub">극작 · 연출 · 축제 기획</span>
             </div>
             <div class="hl-body">
-              <h3>예술창작집단 신사임당 · 부대표</h3>
+              <h3>예술창작집단 신사임당 · 대표</h3>
               <p>5년간 팀을 이끌며 극작·연출·기획을 맡아 왔습니다. AI 뮤지컬과 지역 축제를 무대에 올리고, 관객의 언어로 기술을 번역하는 일을 해 왔습니다.</p>
               <div class="tags">
-                <span>신사임당</span><span>부대표 5년차</span><span>극작 · 연출</span>
+                <span>신사임당</span><span>대표 5년차</span><span>극작 · 연출</span>
               </div>
               <button class="card-link" type="button" data-flip-card>디지털 명함 보기 <span class="arw">→</span></button>
             </div>
@@ -2072,7 +1995,7 @@
                     <img class="bc-back-logo" src="./assets/sinsa-logo.png" alt="예술창작집단 신사임당" width="1080" height="480" loading="lazy" />
                   </div>
                   <div class="bc-back-title">예술창작집단 신사임당</div>
-                  <div class="bc-back-role">부대표 · 유혁상 (5년차)</div>
+                  <div class="bc-back-role">대표 · 유혁상 (5년차)</div>
                   <ul class="bc-list">
                     <li><b>〈술술 풀리는 A.I 축제〉</b> 총감독 — 서울시 민간축제, 3년 연속</li>
                     <li>AI 뮤지컬 <b>〈하루 이야기〉·〈긴급속보! 로봇 방전사건〉·〈100년의 우체국〉</b></li>
@@ -2152,7 +2075,7 @@
     <!-- ================= ABOUT ================= -->
     <section class="section" id="about">
       <div class="wrap">
-        <p class="eyebrow"><span class="idx">08</span> About Me</p>
+        <p class="eyebrow"><span class="idx">07</span> About Me</p>
         <div class="about-grid">
           <div class="about-side">
             <h2 class="h2">AI를 가르치기 전에,<br>사람의 언어를 먼저 배웠습니다</h2>
@@ -2164,11 +2087,11 @@
           <div class="about-text">
             <p class="lead">안녕하세요, AI CREATOR 유혁상입니다.</p>
             <p>복잡한 AI 기술을 일상의 언어와 예술로 풀어내는 강사로 활동하고 있습니다. 삼성전기 전 임직원(약 7,000명)을 4개월간 가르친 경험을 비롯해, 삼성전자, 삼성생명, 삼성화재, 삼성물산, 포스코 등 대기업 임직원을 대상으로 생성형 AI 실무와 멀티에이전트 오케스트레이션을 가르쳐왔고, 서울시 민간축제의 AI 자문위원이자 총감독, 디지털 아트 디렉터로서 AI와 로봇, 예술을 결합한 콘텐츠를 직접 기획·제작하고 있습니다.</p>
-            <p>예술창작집단 신사임당의 부대표로서 5년간 팀을 이끌며, 예술가로서 무대와 축제를 만들어왔습니다. 관객이 이해하지 못한다면 그 공연은 실패라는 것을 현장에서 몸으로 배웠습니다. 어려운 기술을 어려운 채로 전달하지 않는 습관은 거기서 왔습니다.</p>
+            <p>예술창작집단 신사임당의 대표로서 5년간 팀을 이끌며, 예술가로서 무대와 축제를 만들어왔습니다. 관객이 이해하지 못한다면 그 공연은 실패라는 것을 현장에서 몸으로 배웠습니다. 어려운 기술을 어려운 채로 전달하지 않는 습관은 거기서 왔습니다.</p>
             <p>5년 전부터 AI를 창작의 도구로 삼아 작품을 만들고 축제를 열어왔습니다. 작사·작곡을 포함한 전 과정을 AI로 제작한 AI 뮤지컬 〈하루 이야기〉, 〈긴급속보! 로봇 방전사건〉, 〈100년의 우체국〉을 무대에 올렸고, 안산 예술의전당에서 AI 융합 교육을 진행했습니다.</p>
             <div class="about-sign">
               <span class="who">유혁상</span>
-              <span class="role">AI CREATOR · 예술창작집단 신사임당 부대표</span>
+              <span class="role">AI CREATOR · 예술창작집단 신사임당 대표</span>
             </div>
           </div>
         </div>
@@ -2178,7 +2101,7 @@
     <!-- ================= EXPERTISE ================= -->
     <section class="section" id="expertise">
       <div class="wrap">
-        <p class="eyebrow"><span class="idx">09</span> Expertise</p>
+        <p class="eyebrow"><span class="idx">08</span> Expertise</p>
         <h2 class="h2">가르치는 것, 만드는 것</h2>
         <div class="skills" data-stagger>
           <div class="skill rv">
@@ -2230,7 +2153,7 @@
     <!-- ================= CAREER ================= -->
     <section class="section" id="career">
       <div class="wrap">
-        <p class="eyebrow"><span class="idx">10</span> Career</p>
+        <p class="eyebrow"><span class="idx">09</span> Career</p>
         <h2 class="h2">경력</h2>
         <div class="ctabs" id="careerTabs" role="group" aria-label="경력 분야 선택">
           <button class="ctab on" type="button" data-cat="all" aria-pressed="true">전체 <span>10</span></button>
@@ -2326,7 +2249,7 @@
     <!-- ================= PRESS ================= -->
     <section class="section" id="press">
       <div class="wrap">
-        <p class="eyebrow"><span class="idx">11</span> Press</p>
+        <p class="eyebrow"><span class="idx">10</span> Press</p>
         <h2 class="h2">언론에 소개된 기록</h2>
         <div class="press">
           <a class="press-item rv" href="http://www.simin119.com/news/articleView.html?idxno=64476" target="_blank" rel="noopener">
@@ -2361,7 +2284,7 @@
     <!-- ================= FAQ ================= -->
     <section class="section" id="faq">
       <div class="wrap">
-        <p class="eyebrow"><span class="idx">12</span> FAQ</p>
+        <p class="eyebrow"><span class="idx">11</span> FAQ</p>
         <h2 class="h2">강의 문의 전에 자주 묻는 것들</h2>
         <div class="faq" id="faqList">
           <details>
@@ -2402,7 +2325,7 @@
     <!-- ================= CONTACT ================= -->
     <section class="section" id="contact">
       <div class="wrap">
-        <p class="eyebrow"><span class="idx">13</span> Contact</p>
+        <p class="eyebrow"><span class="idx">12</span> Contact</p>
         <div class="contact-grid">
           <div class="contact-card">
             <h3>조직에 맞는 AI 교육,<br>함께 설계하겠습니다</h3>
@@ -2658,41 +2581,6 @@
       });
     });
 
-    /* ---------- mini lesson ---------- */
-    var LESSON = {
-      before: '회의록 요약해줘.',
-      after: '너는 품질팀 업무 보조야. 아래 회의록을 팀장 보고용으로 요약해줘.\n\n- 결정 사항, 담당자, 마감일은 표로 정리\n- 미결 안건은 3줄 이내로 따로 정리\n- 회의록에 없는 내용은 추측하지 말고 "확인 필요"로 표시'
-    };
-    var lessonText = document.getElementById('lessonText');
-    var points = document.getElementById('points');
-    var tabs = [].slice.call(document.querySelectorAll('[data-lesson]'));
-    var timer = null;
-
-    function typeLesson(text) {
-      clearInterval(timer);
-      if (reduce) { lessonText.textContent = text; return; }
-      lessonText.textContent = '';
-      var i = 0;
-      timer = setInterval(function () {
-        i += 2;
-        lessonText.textContent = text.slice(0, i);
-        if (i >= text.length) { clearInterval(timer); lessonText.textContent = text; }
-      }, 16);
-    }
-    tabs.forEach(function (tab) {
-      tab.addEventListener('click', function () {
-        var key = tab.getAttribute('data-lesson');
-        tabs.forEach(function (t) {
-          var on = t === tab;
-          t.classList.toggle('on', on);
-          t.setAttribute('aria-pressed', on ? 'true' : 'false');
-        });
-        points.classList.toggle('show', key === 'after');
-        typeLesson(LESSON[key]);
-      });
-    });
-    typeLesson(LESSON.before);
-
     /* ---------- FAQ: one open at a time, smooth height ---------- */
     var faqItems = [].slice.call(document.querySelectorAll('#faqList details'));
     function faqPanel(d) { return d.querySelector('.a'); }
@@ -2883,7 +2771,7 @@
 
     /* ---------- touch ripple ---------- */
     if (!reduce && window.PointerEvent) {
-      [].slice.call(document.querySelectorAll('.btn, .filter-btn, .ctab, .tab, .program .ask, .card-link, .contact-row, .bc-copy')).forEach(function (el) {
+      [].slice.call(document.querySelectorAll('.btn, .filter-btn, .ctab, .program .ask, .card-link, .contact-row, .bc-copy')).forEach(function (el) {
         el.addEventListener('pointerdown', function (e) {
           var r = el.getBoundingClientRect();
           var size = Math.max(r.width, r.height) * 1.15;
