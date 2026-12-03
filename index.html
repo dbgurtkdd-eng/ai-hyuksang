@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>유혁상 | AI CREATOR · 기업 AI 교육</title>
-  <meta name="description" content="복잡한 AI 기술을 일상의 언어와 예술로 풀어내는 AI CREATOR 유혁상. 삼성전자·삼성생명·삼성화재·삼성물산·포스코 임직원 대상 생성형 AI 실무 교육·임원 튜터링." />
+  <meta name="description" content="복잡한 AI 기술을 일상의 언어와 예술로 풀어내는 AI CREATOR 유혁상. 삼성전기 전 임직원(약 7,000명) 4개월 AI 교육을 비롯해 삼성전자·삼성생명·삼성화재·삼성물산·포스코 임직원 대상 생성형 AI 실무 교육·임원 튜터링." />
   <meta name="theme-color" content="#F7F5F0" />
 
   <meta property="og:type" content="profile" />
   <meta property="og:site_name" content="유혁상 | AI CREATOR" />
   <meta property="og:title" content="유혁상 | AI CREATOR · 기업 AI 교육" />
-  <meta property="og:description" content="임원부터 실무진까지, 현업에 바로 쓰는 AI 교육. 누적 강의 700시간+ · 수강 인원 3,000명+." />
+  <meta property="og:description" content="임원부터 실무진까지, 현업에 바로 쓰는 AI 교육. 삼성전기 전 임직원 약 7,000명 · 4개월 AI 교육. 누적 강의 700시간+ · 수강 인원 3,000명+." />
   <meta property="og:url" content="https://dbgurtkdd-eng.github.io/ai-hyuksang/" />
   <meta property="og:image" content="https://dbgurtkdd-eng.github.io/ai-hyuksang/assets/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -34,7 +34,7 @@
     "name": "유혁상",
     "alternateName": "You Hyuk Sang",
     "jobTitle": "AI CREATOR · 기업 AI 교육 강사",
-    "description": "삼성전자·삼성생명·삼성화재·삼성물산·포스코 임직원 대상 생성형 AI 실무 교육 및 임원 튜터링. 예술창작집단 신사임당 부대표.",
+    "description": "삼성전기 전 임직원(약 7,000명) 4개월 AI 교육, 삼성전자·삼성생명·삼성화재·삼성물산·포스코 임직원 대상 생성형 AI 실무 교육 및 임원 튜터링. 예술창작집단 신사임당 부대표.",
     "email": "mailto:dbgurtkd@nate.com",
     "sameAs": [
       "https://instagram.com/hyuk_sang_",
@@ -885,6 +885,106 @@
     }
 
     /* ============================================================
+       삼성전기 badge highlight
+       ============================================================ */
+    .hl-kicker{
+      display:inline-flex;align-items:center;gap:9px;
+      font-size:.68rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;
+      color:var(--accent);
+    }
+    .hl-kicker::before{content:"";width:18px;height:1px;background:var(--accent);flex:none}
+    .hl.feature.semco{grid-template-columns:.82fr 1.18fr}
+    .hl.feature.semco .hl-media{aspect-ratio:1/1.2;min-height:0;height:auto}
+    .hl.feature.semco .hl-media img{object-position:50% 44%}
+    .hl.third .hl-panel .panel-sub{line-height:1.55;word-break:keep-all}
+    .hl.feature.semco .hl-body{padding:34px clamp(24px,3.2vw,40px)}
+    .hl.feature.semco .hl-body h3{margin-top:14px}
+    .hl-facts{
+      display:grid;grid-template-columns:repeat(2,1fr);gap:14px 18px;
+      margin-top:22px;padding-top:20px;border-top:1px solid var(--line-soft);
+    }
+    .hl-facts div{display:flex;flex-direction:column;gap:2px}
+    .hl-facts dt{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+    .hl-facts dd{margin:0;font-family:var(--serif);font-size:1.02rem;color:var(--ink);letter-spacing:-0.02em;line-height:1.45}
+    .hl.feature.semco .tags{margin-top:18px}
+
+    /* ============================================================
+       Interaction — client chips / tilt / magnetic / flash
+       ============================================================ */
+    .clients .items .client{
+      position:relative;padding:2px 0;
+      font-size:.92rem;font-weight:500;letter-spacing:0.02em;color:var(--ink-2);
+      border:0;background:none;cursor:pointer;
+      transition:color .22s var(--ease);
+    }
+    .clients .items .client::after{
+      content:"";position:absolute;left:0;right:0;bottom:-3px;height:1px;
+      background:currentColor;transform:scaleX(0);transform-origin:left;
+      transition:transform .32s var(--ease);
+    }
+    .clients .items .client:hover,.clients .items .client:focus-visible{color:var(--accent)}
+    .clients .items .client:hover::after,.clients .items .client:focus-visible::after{transform:scaleX(1)}
+
+    .hl.tiltable{
+      position:relative;
+      --rx:0deg; --ry:0deg; --ty:0px;
+      transform:perspective(1200px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(var(--ty));
+      transform-style:preserve-3d;
+      transition:transform .5s var(--ease),box-shadow .4s var(--ease),border-color .4s var(--ease);
+    }
+    .hl.tiltable.live{transition:transform .1s linear,box-shadow .4s var(--ease),border-color .4s var(--ease)}
+    .hl.tiltable:hover{border-color:var(--paper-3);box-shadow:0 30px 58px -40px rgba(20,22,27,.55)}
+    .hl.tiltable::after{
+      content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;
+      box-shadow:inset 0 0 0 1px rgba(27,68,216,0);transition:box-shadow .4s var(--ease);
+    }
+    .hl.tiltable:hover::after{box-shadow:inset 0 0 0 1px rgba(27,68,216,.16)}
+
+    .poster .poster-thumb.tiltable{
+      --rx:0deg; --ry:0deg; --ty:0px;
+      transform:perspective(900px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(var(--ty));
+      transform-style:preserve-3d;
+      transition:transform .5s var(--ease),box-shadow .4s var(--ease);
+    }
+    .poster .poster-thumb.tiltable.live{transition:transform .1s linear,box-shadow .4s var(--ease)}
+
+    .btn{position:relative;overflow:hidden;isolation:isolate}
+    .btn::before{
+      content:"";position:absolute;inset:-1px;z-index:-1;
+      background:var(--accent);transform:translateY(102%);
+      transition:transform .5s var(--ease);
+    }
+    .btn:hover::before{transform:translateY(0)}
+    .btn.ghost::before{background:var(--accent-soft)}
+
+    .stat .bar{transition:width .6s var(--ease),background .3s var(--ease)}
+    .stat{transition:transform .35s var(--ease)}
+    .stat:hover{transform:translateY(-3px)}
+    .stat:hover .bar{width:78px}
+    .stat:hover .num{color:var(--accent)}
+    .stat .num{transition:color .3s var(--ease)}
+
+    @keyframes flash-ring{
+      0%{box-shadow:0 0 0 0 rgba(27,68,216,.34)}
+      55%{box-shadow:0 0 0 8px rgba(27,68,216,.06)}
+      100%{box-shadow:0 0 0 0 rgba(27,68,216,0)}
+    }
+    .is-flash{animation:flash-ring 1.4s var(--ease) 2}
+
+    @keyframes card-in{
+      from{opacity:0;transform:translateY(12px) scale(.99)}
+      to{opacity:1;transform:none}
+    }
+    .program.anim{animation:card-in .42s var(--ease) backwards}
+
+    @media (prefers-reduced-motion:reduce){
+      .hl.tiltable,.poster .poster-thumb.tiltable{transform:none!important;transition:none}
+      .is-flash{animation:none}
+      .program.anim{animation:none}
+      .btn::before{transition:none}
+    }
+
+    /* ============================================================
        Responsive
        ============================================================ */
     @media (max-width:1080px){
@@ -919,6 +1019,10 @@
       .hl-grid{grid-template-columns:repeat(2,1fr)}
       .hl.feature{grid-column:span 2;grid-template-columns:1fr}
       .hl.feature .hl-media{min-height:0;aspect-ratio:16/10}
+      .hl.feature.semco{grid-template-columns:1fr}
+      .hl.feature.semco .hl-media{aspect-ratio:auto;background:var(--paper-2);display:flex;align-items:center;justify-content:center;padding:22px}
+      .hl.feature.semco .hl-media img{width:min(78%,330px);aspect-ratio:4/5;height:auto;border:1px solid var(--line)}
+      .hl.feature.semco .hl-media .zoom-eyebrow{left:14px;bottom:14px}
       .hl.feature .hl-body{padding:26px 26px 28px}
       .hl.third,.hl.half{grid-column:span 1}
       .hl.half .hl-media,.hl.third .hl-media{aspect-ratio:16/11}
@@ -1029,7 +1133,7 @@
             <span class="hero-eyebrow"><span class="dot"></span>AI CREATOR · 기업 AI 교육</span>
             <h1>임원부터 실무진까지,<br>현업에 바로 쓰는 <span class="accent">AI 교육</span></h1>
             <p class="hero-lead">
-              삼성전자·삼성생명·삼성화재·삼성물산·포스코 임직원을 가르쳐 온 경험으로,
+              삼성전기 전 임직원(약 7,000명) 4개월 교육을 포함해, 삼성전자·삼성생명·삼성화재·삼성물산·포스코 임직원을 가르쳐 온 경험으로
               복잡한 AI 기술을 일상의 언어로 풀어 <strong>조직에 맞게 설계</strong>합니다.
             </p>
             <div class="hero-cta">
@@ -1051,7 +1155,7 @@
             <figure class="portrait">
               <img src="./assets/samsung-smartcity-badge.jpg" alt="유혁상 — 삼성전자 스마트시티 2캠퍼스에서" width="1120" height="1120" />
               <figcaption class="portrait-cap">
-                <span><b>유혁상</b> · 배우 · 극작가 출신 AI 강사</span>
+                <span><b>유혁상</b> · 예술가 출신 AI 강사</span>
                 <span>2026</span>
               </figcaption>
             </figure>
@@ -1065,7 +1169,12 @@
         <div class="clients">
           <span class="lbl">출강 기업</span>
           <div class="items">
-            <span>삼성전자</span><span>삼성생명</span><span>삼성화재</span><span>삼성물산</span><span>S사</span><span>포스코</span>
+            <button class="client" type="button" data-target="#hl-semco" aria-label="삼성전기 하이라이트 보기">삼성전기</button>
+            <button class="client" type="button" data-target="#hl-smartcity" aria-label="삼성전자 하이라이트 보기">삼성전자</button>
+            <button class="client" type="button" data-target="#hl-samsung" aria-label="삼성 계열사 하이라이트 보기">삼성생명</button>
+            <button class="client" type="button" data-target="#hl-samsung" aria-label="삼성 계열사 하이라이트 보기">삼성화재</button>
+            <button class="client" type="button" data-target="#hl-samsung" aria-label="삼성 계열사 하이라이트 보기">삼성물산</button>
+            <button class="client" type="button" data-target="#hl-posco" aria-label="포스코 하이라이트 보기">포스코</button>
           </div>
         </div>
       </div>
@@ -1109,7 +1218,7 @@
           <div class="why-card rv">
             <span class="why-num">01</span>
             <h3>무대에서 배운 전달력</h3>
-            <p>극작가이자 연출가로 무대를 만들어 왔습니다. 어려운 기술을 어려운 채로 전달하지 않습니다.</p>
+            <p>예술가로서 무대와 축제를 만들어 왔습니다. 어려운 기술을 어려운 채로 전달하지 않습니다.</p>
           </div>
           <div class="why-card rv">
             <span class="why-num">02</span>
@@ -1168,7 +1277,7 @@
               <dt>대상</dt><dd>실무진, 비개발자</dd>
               <dt>실습</dt><dd>Claude Code, Codex</dd>
               <dt>결과</dt><dd>직접 만든 업무 자동화 도구 또는 앱</dd>
-              <dt>사례</dt><dd>삼성생명·삼성화재·삼성물산·S사 Claude Code 실습</dd>
+              <dt>사례</dt><dd>삼성전기 전 임직원 4개월 과정, 삼성생명·삼성화재·삼성물산 Claude Code 실습</dd>
             </dl>
             <button class="ask" type="button" data-inquiry data-program="실무진 바이브 코딩 실습" data-audience="실무진">이 과정 문의하기 <span class="arw">→</span></button>
           </article>
@@ -1258,20 +1367,41 @@
         <p class="h2-sub">기업 교육의 현장과, AI로 만든 축제·공연의 기록입니다. 이미지를 누르면 크게 볼 수 있습니다.</p>
 
         <div class="hl-grid">
-          <article class="hl feature rv">
+          <article class="hl feature semco rv tiltable" id="hl-semco">
             <div class="hl-media">
-              <img src="./assets/samsung-affiliate-ai-lecture.jpg" alt="삼성전자 스마트시티 2캠퍼스 — 유혁상 강사" width="1100" height="619" loading="lazy" data-zoom data-cap="삼성전자 스마트시티 2캠퍼스 · 2026" />
+              <img src="./assets/samsung-semco-badge.jpg" alt="삼성전기 출입증 — 유혁상 · 멀티캠퍼스" width="1200" height="1500" loading="lazy" data-zoom data-cap="삼성전기 출입증 · 멀티캠퍼스" />
+              <span class="zoom-eyebrow">누르면 크게 보기</span>
             </div>
             <div class="hl-body">
-              <h3>S사 스마트시티 2캠퍼스 · 기술 튜터</h3>
-              <p>S사 AX부문 워크숍에서 임직원 대상 AI 교육을 진행했습니다. 2026년 5월, 삼성전자 MX 사업부 스마트시티 2캠퍼스 워크숍의 기술 튜터로 참여했습니다.</p>
+              <span class="hl-kicker">삼성전기 · SAMSUNG SEMCO</span>
+              <h3>삼성전기 전 임직원 약 7,000명,<br>4개월의 AI 교육</h3>
+              <p>멀티캠퍼스를 통해 삼성전기 전 임직원(약 7,000명 규모)을 대상으로 4개월간 진행된 AI 교육에 강사로 참여했습니다. 한 사람의 업무가 아니라 조직 전체의 일하는 방식을 바꾸는 규모의 교육이었습니다.</p>
+              <dl class="hl-facts">
+                <div><dt>대상</dt><dd>삼성전기 전 임직원</dd></div>
+                <div><dt>규모</dt><dd>약 7,000명</dd></div>
+                <div><dt>기간</dt><dd>4개월</dd></div>
+                <div><dt>운영</dt><dd>멀티캠퍼스</dd></div>
+              </dl>
               <div class="tags">
-                <span>S사</span><span>AX부문</span><span>스마트시티 2캠퍼스</span><span>2026</span>
+                <span>삼성전기</span><span>전 임직원 7,000명</span><span>4개월</span><span>멀티캠퍼스</span>
               </div>
             </div>
           </article>
 
-          <article class="hl third rv">
+          <article class="hl third rv tiltable" id="hl-smartcity">
+            <div class="hl-media">
+              <img src="./assets/samsung-affiliate-ai-lecture.jpg" alt="삼성전자 스마트시티 2캠퍼스 — 유혁상 강사" width="1100" height="619" loading="lazy" data-zoom data-cap="삼성전자 스마트시티 2캠퍼스 · 2026" />
+            </div>
+            <div class="hl-body">
+              <h3>삼성전자 스마트시티 2캠퍼스 · 기술 튜터</h3>
+              <p>2026년 5월, 삼성전자 MX 사업부 스마트시티 2캠퍼스 워크숍에서 임직원 대상 AI 교육을 진행하며 기술 튜터로 참여했습니다.</p>
+              <div class="tags">
+                <span>삼성전자</span><span>AX부문</span><span>스마트시티 2캠퍼스</span><span>2026</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="hl third rv tiltable" id="hl-posco">
             <div class="hl-media">
               <img src="./assets/posco-exec-ai-tutoring.jpg" alt="포스코 본사 임원 AI 튜터링" width="1100" height="619" loading="lazy" data-zoom data-cap="포스코 본사 임원 대상 AI 튜터링" />
             </div>
@@ -1284,22 +1414,22 @@
             </div>
           </article>
 
-          <article class="hl third light rv">
+          <article class="hl third light rv" id="hl-samsung">
             <div class="hl-panel light">
               <span class="panel-kicker">출강 계열사</span>
-              <span class="panel-big">삼성전자 · 삼성생명<br>삼성화재 · 삼성물산 · S사</span>
-              <span class="panel-sub">Claude Code · Codex · Gemini 실습</span>
+              <span class="panel-big">삼성 그룹<br>5개 계열사</span>
+              <span class="panel-sub">삼성전자 · 삼성전기 · 삼성생명<br>삼성화재 · 삼성물산</span>
             </div>
             <div class="hl-body">
               <h3>삼성 계열사 임직원 AI 강의</h3>
-              <p>삼성전자를 비롯해 삼성생명·삼성화재·삼성물산·S사 임직원을 대상으로 생성형 AI 실무와 Claude Code·Codex·Gemini 실습 교육을 진행했습니다.</p>
+              <p>삼성전기 전 임직원 4개월 과정을 포함해, 삼성전자·삼성생명·삼성화재·삼성물산 임직원을 대상으로 생성형 AI 실무와 Claude Code·Codex·Gemini 실습 교육을 진행했습니다.</p>
               <div class="tags">
-                <span>삼성전자</span><span>삼성생명</span><span>삼성화재</span><span>삼성물산</span>
+                <span>삼성전자</span><span>삼성전기</span><span>삼성생명</span><span>삼성화재</span><span>삼성물산</span>
               </div>
             </div>
           </article>
 
-          <article class="hl third rv">
+          <article class="hl third rv tiltable" id="hl-festival">
             <div class="hl-media">
               <img src="./assets/festival-scene.jpg" alt="제3회 술술 풀리는 A.I 축제 현장 — 부대표 유혁상" width="1680" height="945" loading="lazy" data-zoom data-cap="제3회 술술 풀리는 A.I 축제 · 예술창작집단 신사임당" />
             </div>
@@ -1313,7 +1443,7 @@
             </div>
           </article>
 
-          <article class="hl half rv">
+          <article class="hl third rv tiltable" id="hl-ansan">
             <div class="hl-media">
               <img src="./assets/ansan-ai-digital-performance.jpg" alt="안산 예술의전당 AI 디지털 스마트 공연 제작 프로젝트" width="1100" height="619" loading="lazy" data-zoom data-cap="안산 예술의전당 AI 디지털 스마트 공연 제작 프로젝트" />
             </div>
@@ -1326,7 +1456,7 @@
             </div>
           </article>
 
-          <article class="hl half rv">
+          <article class="hl third rv">
             <div class="hl-panel">
               <span class="panel-kicker">예술창작집단 신사임당</span>
               <span class="panel-big">부대표<br>5년차</span>
@@ -1345,19 +1475,19 @@
         <h3 class="sub-head">축제 포스터 아카이브 <em>서울시 민간축제 지원사업 · 디지털 아트 디렉션 참여작</em></h3>
         <div class="posters">
           <div class="poster rv">
-            <div class="poster-thumb"><img src="./assets/poster-3rd-sulsul-ai-festival.jpg" alt="제3회 술술 풀리는 A.I 축제 포스터" width="640" height="800" loading="lazy" data-zoom data-cap="제3회 술술 풀리는 A.I 축제 (2026)" /></div>
+            <div class="poster-thumb tiltable"><img src="./assets/poster-3rd-sulsul-ai-festival.jpg" alt="제3회 술술 풀리는 A.I 축제 포스터" width="640" height="800" loading="lazy" data-zoom data-cap="제3회 술술 풀리는 A.I 축제 (2026)" /></div>
             <span class="poster-cap"><span>제3회 A.I 축제</span><em>2026</em></span>
           </div>
           <div class="poster rv">
-            <div class="poster-thumb"><img src="./assets/poster-2nd-sulsul-ai-festival.jpg" alt="제2회 술술 풀리는 A.I 축제 포스터" width="640" height="903" loading="lazy" data-zoom data-cap="제2회 술술 풀리는 A.I 축제 (2025)" /></div>
+            <div class="poster-thumb tiltable"><img src="./assets/poster-2nd-sulsul-ai-festival.jpg" alt="제2회 술술 풀리는 A.I 축제 포스터" width="640" height="903" loading="lazy" data-zoom data-cap="제2회 술술 풀리는 A.I 축제 (2025)" /></div>
             <span class="poster-cap"><span>제2회 A.I 축제</span><em>2025</em></span>
           </div>
           <div class="poster rv">
-            <div class="poster-thumb"><img src="./assets/poster-2025-gyeongsu-yeon-family-festival.jpg" alt="2025 서울 경수연 가족축제 포스터" width="640" height="905" loading="lazy" data-zoom data-cap="2025 서울 경수연 가족축제" /></div>
+            <div class="poster-thumb tiltable"><img src="./assets/poster-2025-gyeongsu-yeon-family-festival.jpg" alt="2025 서울 경수연 가족축제 포스터" width="640" height="905" loading="lazy" data-zoom data-cap="2025 서울 경수연 가족축제" /></div>
             <span class="poster-cap"><span>경수연 가족축제</span><em>2025</em></span>
           </div>
           <div class="poster rv">
-            <div class="poster-thumb"><img src="./assets/poster-2024-gyeongsu-yeon-family-festival.jpg" alt="2024 서울 경수연 가족축제 포스터" width="640" height="905" loading="lazy" data-zoom data-cap="2024 서울 경수연 가족축제" /></div>
+            <div class="poster-thumb tiltable"><img src="./assets/poster-2024-gyeongsu-yeon-family-festival.jpg" alt="2024 서울 경수연 가족축제 포스터" width="640" height="905" loading="lazy" data-zoom data-cap="2024 서울 경수연 가족축제" /></div>
             <span class="poster-cap"><span>경수연 가족축제</span><em>2024</em></span>
           </div>
         </div>
@@ -1366,15 +1496,15 @@
         <h3 class="sub-head">AI 뮤지컬 포스터 <em>작사·작곡까지 전 과정을 AI로 제작한 창작 뮤지컬</em></h3>
         <div class="posters">
           <div class="poster rv">
-            <div class="poster-thumb"><img src="./assets/poster-ai-musical-haru.jpg" alt="AI 뮤지컬 하루 이야기 포스터" width="640" height="1094" loading="lazy" data-zoom data-cap="AI 뮤지컬 〈하루 이야기〉 (2025)" /></div>
+            <div class="poster-thumb tiltable"><img src="./assets/poster-ai-musical-haru.jpg" alt="AI 뮤지컬 하루 이야기 포스터" width="640" height="1094" loading="lazy" data-zoom data-cap="AI 뮤지컬 〈하루 이야기〉 (2025)" /></div>
             <span class="poster-cap"><span>하루 이야기</span><em>2025</em></span>
           </div>
           <div class="poster rv">
-            <div class="poster-thumb"><img src="./assets/poster-ai-musical-robot-blackout.jpg" alt="긴급속보 로봇 방전사건 포스터" width="640" height="845" loading="lazy" data-zoom data-cap="AI 뮤지컬 〈긴급속보! 로봇 방전사건〉 (2026)" /></div>
+            <div class="poster-thumb tiltable"><img src="./assets/poster-ai-musical-robot-blackout.jpg" alt="긴급속보 로봇 방전사건 포스터" width="640" height="845" loading="lazy" data-zoom data-cap="AI 뮤지컬 〈긴급속보! 로봇 방전사건〉 (2026)" /></div>
             <span class="poster-cap"><span>로봇 방전사건</span><em>2026</em></span>
           </div>
           <div class="poster rv">
-            <div class="poster-thumb"><img src="./assets/poster-100-year-post-office.jpg" alt="100년의 우체국 포스터" width="640" height="905" loading="lazy" data-zoom data-cap="삼각산 소나무 전설극 〈100년의 우체국〉 (2026)" /></div>
+            <div class="poster-thumb tiltable"><img src="./assets/poster-100-year-post-office.jpg" alt="100년의 우체국 포스터" width="640" height="905" loading="lazy" data-zoom data-cap="삼각산 소나무 전설극 〈100년의 우체국〉 (2026)" /></div>
             <span class="poster-cap"><span>100년의 우체국</span><em>2026</em></span>
           </div>
           <div class="poster rv">
@@ -1398,8 +1528,8 @@
           </div>
           <div class="about-text">
             <p class="lead">안녕하세요, AI CREATOR 유혁상입니다.</p>
-            <p>복잡한 AI 기술을 일상의 언어와 예술로 풀어내는 강사로 활동하고 있습니다. 삼성전자, 삼성생명, 삼성화재, 삼성물산, S사, 포스코 등 대기업 임직원을 대상으로 생성형 AI 실무와 멀티에이전트 오케스트레이션을 가르쳐왔고, 서울시 민간축제의 AI 자문위원이자 총감독, 디지털 아트 디렉터로서 AI와 로봇, 예술을 결합한 콘텐츠를 직접 기획·제작하고 있습니다.</p>
-            <p>예술창작집단 신사임당의 부대표로서 5년간 팀을 이끌며, 극작가이자 연출가로 무대를 만들어왔습니다. 관객이 이해하지 못하면 그 공연은 실패라는 것을 현장에서 몸으로 배웠습니다. 어려운 기술을 어려운 채로 전달하지 않는 습관은 거기서 왔습니다.</p>
+            <p>복잡한 AI 기술을 일상의 언어와 예술로 풀어내는 강사로 활동하고 있습니다. 삼성전기 전 임직원(약 7,000명)을 4개월간 가르친 경험을 비롯해, 삼성전자, 삼성생명, 삼성화재, 삼성물산, 포스코 등 대기업 임직원을 대상으로 생성형 AI 실무와 멀티에이전트 오케스트레이션을 가르쳐왔고, 서울시 민간축제의 AI 자문위원이자 총감독, 디지털 아트 디렉터로서 AI와 로봇, 예술을 결합한 콘텐츠를 직접 기획·제작하고 있습니다.</p>
+            <p>예술창작집단 신사임당의 부대표로서 5년간 팀을 이끌며, 예술가로서 무대와 축제를 만들어왔습니다. 관객이 이해하지 못한다면 그 공연은 실패라는 것을 현장에서 몸으로 배웠습니다. 어려운 기술을 어려운 채로 전달하지 않는 습관은 거기서 왔습니다.</p>
             <p>5년 전부터 AI를 창작의 도구로 삼아 작품을 만들고 축제를 열어왔습니다. 작사·작곡을 포함한 전 과정을 AI로 제작한 AI 뮤지컬 〈하루 이야기〉, 〈긴급속보! 로봇 방전사건〉, 〈100년의 우체국〉을 무대에 올렸고, 안산 예술의전당에서 AI 융합 교육을 진행했습니다.</p>
             <div class="about-sign">
               <span class="who">유혁상</span>
@@ -1471,9 +1601,17 @@
           <div class="titem now rv">
             <span class="yr">2026</span>
             <div class="body">
+              <h3>삼성전기 전 임직원 대상 4개월 AI 교육 · 멀티캠퍼스</h3>
+              <p>삼성전기 전 임직원(약 7,000명 규모)을 대상으로 4개월간 진행된 생성형 AI 교육에 강사로 참여 (멀티캠퍼스 운영)</p>
+              <div class="tags"><span>삼성전기</span><span>전 임직원 7,000명</span><span>4개월</span><span>멀티캠퍼스</span></div>
+            </div>
+          </div>
+          <div class="titem now rv">
+            <span class="yr">2026</span>
+            <div class="body">
               <h3>삼성전자 스마트시티 2캠퍼스 AX부문 · 기술 튜터</h3>
-              <p>S사 AX부문 임직원 대상 AI 교육 진행 (2026년 5월 워크숍 기술 튜터)</p>
-              <div class="tags"><span>S사</span><span>AX부문</span></div>
+              <p>삼성전자 MX 사업부 AX부문 임직원 대상 AI 교육 진행 (2026년 5월 워크숍 기술 튜터)</p>
+              <div class="tags"><span>삼성전자</span><span>AX부문</span></div>
             </div>
           </div>
           <div class="titem now rv">
@@ -1503,7 +1641,7 @@
           <div class="titem now rv">
             <span class="yr">2026</span>
             <div class="body">
-              <h3>삼성생명 · 삼성화재 · 삼성물산 · S사 AI 튜터</h3>
+              <h3>삼성생명 · 삼성화재 · 삼성물산 AI 튜터</h3>
               <p>계열사 임직원 대상 AI 실무 튜터링, CLAUDE CODE 실습</p>
               <div class="tags"><span>CLAUDE CODE</span></div>
             </div>
@@ -1853,9 +1991,18 @@
           b.classList.toggle('on', on);
           b.setAttribute('aria-pressed', on ? 'true' : 'false');
         });
+        var shown = 0;
         cards.forEach(function (card) {
           var show = key === 'all' || card.getAttribute('data-track') === key;
+          card.classList.remove('anim');
+          card.style.animationDelay = '';
           card.style.display = show ? '' : 'none';
+          if (show && !reduce) {
+            card.style.animationDelay = (shown * 55) + 'ms';
+            shown += 1;
+            void card.offsetWidth;
+            card.classList.add('anim');
+          }
         });
       });
     });
@@ -2122,6 +2269,73 @@
 
       statusEl.innerHTML = '메일 앱이 열립니다. 보내기 전에 내용을 확인해 주세요. 메일 앱이 없다면 <strong>' + EMAIL + '</strong> 로 같은 내용을 보내주세요.';
       window.location.href = href;
+    });
+
+    /* ---------- 3D tilt (pointer:fine only) ---------- */
+    var fine = window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+    if (!reduce && fine) {
+      [].slice.call(document.querySelectorAll('.tiltable')).forEach(function (card) {
+        var rect = null, raf = 0, cx = 0, cy = 0;
+        var isPoster = card.classList.contains('poster-thumb');
+        var amtX = isPoster ? 4 : 5.2;
+        var amtY = isPoster ? 5 : 6.5;
+        function apply() {
+          raf = 0;
+          if (!rect) return;
+          var px = (cx - rect.left) / rect.width - .5;
+          var py = (cy - rect.top) / rect.height - .5;
+          card.style.setProperty('--ry', (px * amtY).toFixed(2) + 'deg');
+          card.style.setProperty('--rx', (-py * amtX).toFixed(2) + 'deg');
+          card.style.setProperty('--ty', '-4px');
+        }
+        card.addEventListener('pointerenter', function (e) {
+          rect = card.getBoundingClientRect();
+          cx = e.clientX; cy = e.clientY;
+          card.classList.add('live');
+        });
+        card.addEventListener('pointermove', function (e) {
+          cx = e.clientX; cy = e.clientY;
+          if (raf) return;
+          raf = requestAnimationFrame(apply);
+        });
+        card.addEventListener('pointerleave', function () {
+          if (raf) { cancelAnimationFrame(raf); raf = 0; }
+          card.classList.remove('live');
+          card.style.setProperty('--rx', '0deg');
+          card.style.setProperty('--ry', '0deg');
+          card.style.setProperty('--ty', '0px');
+          rect = null;
+        });
+      });
+
+      /* magnetic buttons */
+      [].slice.call(document.querySelectorAll('.btn')).forEach(function (b) {
+        b.addEventListener('pointermove', function (e) {
+          var r = b.getBoundingClientRect();
+          var dx = (e.clientX - (r.left + r.width / 2)) / (r.width / 2);
+          var dy = (e.clientY - (r.top + r.height / 2)) / (r.height / 2);
+          b.style.transform = 'translate(' + (dx * 3).toFixed(2) + 'px,' + (dy * 2.4).toFixed(2) + 'px)';
+        });
+        b.addEventListener('pointerleave', function () { b.style.transform = ''; });
+      });
+    }
+
+    /* ---------- client chips → related highlight ---------- */
+    function flashTarget(el) {
+      el.classList.remove('is-flash');
+      void el.offsetWidth;
+      el.classList.add('is-flash');
+      setTimeout(function () { el.classList.remove('is-flash'); }, 3000);
+    }
+    [].slice.call(document.querySelectorAll('.client')).forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        var sel = chip.getAttribute('data-target');
+        var el = sel ? document.querySelector(sel) : null;
+        if (!el) return;
+        var y = el.getBoundingClientRect().top + (window.scrollY || window.pageYOffset) - 80;
+        window.scrollTo({ top: y > 0 ? y : 0, behavior: reduce ? 'auto' : 'smooth' });
+        setTimeout(function () { flashTarget(el); }, reduce ? 60 : 500);
+      });
     });
 
     /* ---------- keyboard ---------- */
