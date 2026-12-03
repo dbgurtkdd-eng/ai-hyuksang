@@ -1,0 +1,2144 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>유혁상 | AI CREATOR · 기업 AI 교육</title>
+  <meta name="description" content="복잡한 AI 기술을 일상의 언어와 예술로 풀어내는 AI CREATOR 유혁상. 삼성전자·삼성생명·삼성화재·삼성물산·포스코 임직원 대상 생성형 AI 실무 교육·임원 튜터링." />
+  <meta name="theme-color" content="#F7F5F0" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="유혁상 | AI CREATOR" />
+  <meta property="og:title" content="유혁상 | AI CREATOR · 기업 AI 교육" />
+  <meta property="og:description" content="임원부터 실무진까지, 현업에 바로 쓰는 AI 교육. 누적 강의 700시간+ · 수강 인원 3,000명+." />
+  <meta property="og:url" content="https://dbgurtkdd-eng.github.io/ai-hyuksang/" />
+  <meta property="og:image" content="https://dbgurtkdd-eng.github.io/ai-hyuksang/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="유혁상 | AI CREATOR · 기업 AI 교육" />
+  <meta name="twitter:description" content="임원부터 실무진까지, 현업에 바로 쓰는 AI 교육." />
+  <meta name="twitter:image" content="https://dbgurtkdd-eng.github.io/ai-hyuksang/assets/og-image.jpg" />
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "유혁상",
+    "alternateName": "You Hyuk Sang",
+    "jobTitle": "AI CREATOR · 기업 AI 교육 강사",
+    "description": "삼성전자·삼성생명·삼성화재·삼성물산·포스코 임직원 대상 생성형 AI 실무 교육 및 임원 튜터링. 예술창작집단 신사임당 부대표.",
+    "email": "mailto:dbgurtkd@nate.com",
+    "sameAs": [
+      "https://instagram.com/hyuk_sang_",
+      "https://youtube.com/channel/UC8gwN4SkHT_Qf6HXMu3nZrQ"
+    ]
+  }
+  </script>
+
+  <style>
+    /* ============================================================
+       Design tokens
+       ============================================================ */    :root{
+      --paper:#F7F5F0;
+      --paper-2:#EFEBE2;
+      --paper-3:#E6E1D6;
+      --ink:#14161B;
+      --ink-2:#23262D;
+      --body:#3F444E;
+      --muted:#6E7480;
+      --line:#D9D4C9;
+      --line-soft:#E5E1D8;
+      --accent:#1B44D8;
+      --accent-soft:#E8EDFC;
+      --white:#FFFFFF;
+
+      --serif:'Noto Serif KR','Nanum Myeongjo',Batang,serif;
+      --sans:'Pretendard Variable',Pretendard,'Noto Sans KR',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+      --mono:'SFMono-Regular',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace;
+
+      --wrap:1200px;
+      --pad:clamp(20px,5vw,48px);
+      --r:4px;
+      --ease:cubic-bezier(.22,.61,.36,1);
+    }
+
+    *,*::before,*::after{box-sizing:border-box}
+    html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+    body{
+      margin:0;
+      background:var(--paper);
+      color:var(--body);
+      font-family:var(--sans);
+      font-size:16px;
+      line-height:1.75;
+      font-weight:400;
+      letter-spacing:-0.01em;
+      -webkit-font-smoothing:antialiased;
+      overflow-x:hidden;
+    }
+    body.is-locked{overflow:hidden}
+
+    img{max-width:100%;height:auto;display:block}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+    h1,h2,h3,h4,p,dl,dd,ol,ul{margin:0}
+    ::selection{background:var(--ink);color:var(--paper)}
+
+    :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+    .skip{
+      position:absolute;left:-999px;top:0;z-index:200;
+      background:var(--ink);color:var(--paper);padding:12px 18px;border-radius:0 0 var(--r) 0;
+    }
+    .skip:focus{left:0}
+
+    /* ============================================================
+       Shared layout
+       ============================================================ */
+    .wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+
+    .section{padding:clamp(64px,9vw,116px) 0;border-top:1px solid var(--line-soft)}
+    .section.first{border-top:0}
+    section[id]{scroll-margin-top:84px}
+
+    .eyebrow{
+      display:flex;align-items:center;gap:12px;
+      font-size:.72rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;
+      color:var(--muted);
+    }
+    .eyebrow::before{content:"";width:26px;height:1px;background:var(--line);flex:none}
+    .eyebrow .idx{color:var(--accent);font-variant-numeric:tabular-nums}
+
+    .h2{
+      font-family:var(--serif);font-weight:500;
+      color:var(--ink);
+      font-size:clamp(1.55rem,3.2vw,2.35rem);
+      line-height:1.35;letter-spacing:-0.03em;
+      margin-top:18px;word-break:keep-all;
+    }
+    .h2-sub{max-width:600px;margin-top:14px;color:var(--muted);font-size:.98rem;line-height:1.8;word-break:keep-all}
+
+    .rule{height:1px;background:var(--line-soft);border:0;margin:0}
+
+    /* ============================================================
+       Top bar
+       ============================================================ */
+    .progress{
+      position:fixed;top:0;left:0;height:2px;width:0;z-index:120;
+      background:var(--accent);transition:width .1s linear;
+    }
+
+    .topbar{
+      position:sticky;top:0;z-index:100;
+      background:rgba(247,245,240,.86);
+      backdrop-filter:blur(14px) saturate(1.1);
+      -webkit-backdrop-filter:blur(14px) saturate(1.1);
+      border-bottom:1px solid transparent;
+      transition:border-color .3s var(--ease),background .3s var(--ease);
+    }
+    .topbar.scrolled{border-bottom-color:var(--line);background:rgba(247,245,240,.94)}
+    .topbar-inner{
+      display:flex;align-items:center;justify-content:space-between;gap:24px;
+      height:72px;
+    }
+    .brand{display:flex;align-items:baseline;gap:10px;font-weight:600;color:var(--ink);letter-spacing:-0.02em;font-size:1.02rem}
+    .brand em{
+      font-style:normal;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;
+      color:var(--muted);font-weight:500;padding-left:10px;border-left:1px solid var(--line);
+    }
+    .nav{display:flex;align-items:center;gap:30px}
+    .nav a{
+      position:relative;font-size:.9rem;color:var(--ink-2);font-weight:450;
+      padding:6px 0;transition:color .2s var(--ease);
+    }
+    .nav a::after{
+      content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+      background:var(--ink);transform:scaleX(0);transform-origin:left;
+      transition:transform .3s var(--ease);
+    }
+    .nav a:hover{color:var(--ink)}
+    .nav a:hover::after,.nav a.active::after{transform:scaleX(1)}
+    .nav a.active{color:var(--ink);font-weight:600}
+
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:9px;
+      padding:14px 24px;border-radius:var(--r);
+      font-size:.92rem;font-weight:600;letter-spacing:-0.01em;
+      background:var(--ink);color:var(--paper);
+      border:1px solid var(--ink);
+      transition:background .25s var(--ease),color .25s var(--ease),transform .25s var(--ease),box-shadow .25s var(--ease);
+    }
+    .btn:hover{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:0 10px 24px -14px rgba(27,68,216,.7)}
+    .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+    .btn.ghost:hover{background:transparent;color:var(--accent);border-color:var(--accent);box-shadow:none}
+    .btn.small{padding:11px 18px;font-size:.84rem}
+    .btn .ic{width:15px;height:15px;flex:none}
+    .btn svg{fill:currentColor}
+
+    .topbar .btn{display:inline-flex}
+    .burger{display:none;width:44px;height:44px;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:var(--r)}
+    .burger span{display:block;width:18px;height:1.5px;background:var(--ink);position:relative;transition:background .2s}
+    .burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:1.5px;background:var(--ink);transition:transform .3s var(--ease),top .3s var(--ease)}
+    .burger span::before{top:-5px}
+    .burger span::after{top:5px}
+    .burger[aria-expanded="true"] span{background:transparent}
+    .burger[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+    .burger[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+    .mobile-menu{
+      display:none;position:fixed;inset:72px 0 0;z-index:99;background:var(--paper);
+      padding:28px var(--pad) 40px;border-top:1px solid var(--line);
+      overflow-y:auto;
+    }
+    .mobile-menu.open{display:block}
+    .mobile-menu a{
+      display:flex;justify-content:space-between;align-items:center;
+      padding:18px 0;border-bottom:1px solid var(--line-soft);
+      font-family:var(--serif);font-size:1.28rem;color:var(--ink);
+    }
+    .mobile-menu a span{font-family:var(--sans);font-size:.7rem;color:var(--muted);letter-spacing:.14em}
+    .mobile-menu .btn{margin-top:26px;width:100%}
+
+    /* ============================================================
+       Hero
+       ============================================================ */
+    .hero{
+      position:relative;
+      padding:clamp(48px,7vw,86px) 0 clamp(56px,7vw,92px);
+      overflow:hidden;
+    }
+    .hero::before{
+      content:"";position:absolute;inset:0;pointer-events:none;
+      background:
+        radial-gradient(900px 420px at 78% 8%, rgba(27,68,216,.07), transparent 62%),
+        radial-gradient(700px 380px at 6% 92%, rgba(184,115,51,.06), transparent 65%);
+    }
+    .hero-grid{
+      position:relative;
+      display:grid;grid-template-columns:1.12fr .88fr;
+      gap:clamp(32px,5vw,72px);align-items:center;
+    }
+    .hero-copy{max-width:660px}
+    .hero-eyebrow{
+      display:inline-flex;align-items:center;gap:10px;
+      font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-2);
+      padding:7px 14px 7px 12px;border:1px solid var(--line);border-radius:100px;
+      background:rgba(255,255,255,.55);
+    }
+    .hero-eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none}
+
+    h1{
+      margin-top:26px;
+      font-family:var(--serif);font-weight:500;
+      color:var(--ink);
+      font-size:clamp(2.1rem,5.4vw,3.9rem);
+      line-height:1.24;letter-spacing:-0.045em;
+      word-break:keep-all;
+    }
+    h1 .accent{position:relative;white-space:nowrap}
+    h1 .accent::after{
+      content:"";position:absolute;left:0;right:0;bottom:.04em;height:.32em;
+      background:rgba(27,68,216,.12);z-index:-1;
+    }
+    .hero-lead{
+      margin-top:24px;max-width:520px;
+      font-size:clamp(.98rem,1.35vw,1.08rem);line-height:1.85;color:var(--body);
+      word-break:keep-all;
+    }
+    .hero-lead strong{color:var(--ink);font-weight:600}
+    .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+    .hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+    .chip{
+      font-size:.78rem;color:var(--ink-2);letter-spacing:-0.005em;
+      border:1px solid var(--line);background:rgba(255,255,255,.5);
+      padding:6px 12px;border-radius:100px;
+    }
+
+    .hero-media{position:relative}
+    .portrait{
+      position:relative;border:1px solid var(--line);background:var(--white);
+      padding:10px;border-radius:var(--r);
+    }
+    .portrait img{
+      width:100%;aspect-ratio:4/4.7;object-fit:cover;object-position:50% 34%;
+      border-radius:1px;
+    }
+    .portrait::after{
+      content:"";position:absolute;right:-14px;bottom:-14px;width:72px;height:72px;
+      border-right:1px solid var(--line);border-bottom:1px solid var(--line);
+      pointer-events:none;
+    }
+    .portrait-cap{
+      display:flex;justify-content:space-between;align-items:center;gap:12px;
+      padding:12px 4px 2px;font-size:.74rem;color:var(--muted);letter-spacing:.02em;
+    }
+    .portrait-cap b{color:var(--ink);font-weight:600}
+    .hero-note{
+      position:absolute;left:-18px;bottom:52px;
+      background:var(--ink);color:var(--paper);
+      padding:16px 18px;border-radius:var(--r);
+      box-shadow:0 18px 40px -26px rgba(20,22,27,.9);
+      max-width:210px;
+    }
+    .hero-note .n{
+      display:block;font-family:var(--serif);font-size:1.5rem;line-height:1.1;color:#fff;letter-spacing:-0.02em;
+    }
+    .hero-note .l{display:block;margin-top:6px;font-size:.72rem;color:rgba(247,245,240,.68);line-height:1.5}
+
+    /* client strip */
+    .clients{
+      position:relative;margin-top:clamp(40px,5vw,64px);
+      border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+      padding:18px 0;
+      display:flex;align-items:center;gap:26px;flex-wrap:wrap;
+    }
+    .clients .lbl{
+      font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);
+      flex:none;padding-right:26px;border-right:1px solid var(--line);
+    }
+    .clients .items{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center}
+    .clients .items span{
+      font-size:.92rem;color:var(--ink-2);font-weight:500;letter-spacing:0.02em;
+      position:relative;
+    }
+
+    /* ============================================================
+       Stats
+       ============================================================ */
+    .stats{
+      display:grid;grid-template-columns:repeat(4,1fr);
+      border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+      margin-top:36px;
+    }
+    .stat{
+      padding:34px 28px 30px 0;
+      border-right:1px solid var(--line-soft);
+      position:relative;
+    }
+    .stat + .stat{padding-left:28px}
+    .stat:last-child{border-right:0}
+    .stat .num{
+      font-family:var(--serif);font-weight:500;color:var(--ink);
+      font-size:clamp(2rem,3.6vw,2.9rem);line-height:1.05;letter-spacing:-0.045em;
+      font-variant-numeric:tabular-nums;
+    }
+    .stat .bar{display:block;width:30px;height:2px;background:var(--accent);margin:18px 0 14px;transition:width .8s var(--ease)}
+    .stat.in .bar{width:56px}
+    .stat .lbl{font-size:.86rem;color:var(--muted);letter-spacing:0.01em}
+
+    /* ============================================================
+       Why
+       ============================================================ */
+    .why-grid{
+      display:grid;grid-template-columns:repeat(3,1fr);gap:0;
+      margin-top:44px;border-top:1px solid var(--line);
+    }
+    .why-card{
+      padding:34px 30px 34px 0;
+      border-right:1px solid var(--line-soft);
+      position:relative;
+    }
+    .why-card + .why-card{padding-left:30px}
+    .why-card:last-child{border-right:0;padding-right:0}
+    .why-num{
+      font-size:.72rem;letter-spacing:.16em;color:var(--accent);font-weight:600;
+    }
+    .why-card h3{
+      margin-top:16px;font-family:var(--serif);font-weight:500;color:var(--ink);
+      font-size:1.18rem;line-height:1.5;letter-spacing:-0.02em;
+    }
+    .why-card p{margin-top:12px;font-size:.93rem;color:var(--body);line-height:1.8;word-break:keep-all}
+
+    /* ============================================================
+       Programs
+       ============================================================ */
+    .filter{
+      display:flex;flex-wrap:wrap;gap:8px;margin-top:36px;align-items:center;
+    }
+    .filter .lbl{font-size:.8rem;color:var(--muted);margin-right:8px}
+    .filter-btn{
+      padding:9px 16px;border:1px solid var(--line);border-radius:100px;
+      font-size:.84rem;color:var(--ink-2);background:transparent;
+      transition:all .22s var(--ease);
+    }
+    .filter-btn:hover{border-color:var(--ink);color:var(--ink)}
+    .filter-btn.on{background:var(--ink);border-color:var(--ink);color:var(--paper);font-weight:600}
+
+    .program-grid{
+      display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:26px;
+    }
+    .program{
+      display:flex;flex-direction:column;
+      background:var(--white);border:1px solid var(--line);border-radius:var(--r);
+      padding:30px 30px 26px;
+      transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s var(--ease),opacity .35s var(--ease);
+    }
+    .program:hover{transform:translateY(-3px);border-color:var(--paper-3);box-shadow:0 24px 46px -34px rgba(20,22,27,.45)}
+    .program-top{display:flex;align-items:center;justify-content:space-between;gap:14px}
+    .program-num{
+      font-size:.72rem;letter-spacing:.16em;color:var(--muted);font-variant-numeric:tabular-nums;
+    }
+    .program-role{
+      font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;
+      color:var(--accent);border:1px solid rgba(27,68,216,.25);background:var(--accent-soft);
+      padding:4px 9px;border-radius:2px;font-weight:600;
+    }
+    .program h3{
+      margin-top:16px;font-family:var(--serif);font-weight:500;color:var(--ink);
+      font-size:1.3rem;line-height:1.45;letter-spacing:-0.025em;word-break:keep-all;
+    }
+    .program > p{margin-top:12px;font-size:.92rem;line-height:1.8;color:var(--body);word-break:keep-all}
+    .program dl{
+      margin-top:22px;padding-top:18px;border-top:1px solid var(--line-soft);
+      display:grid;grid-template-columns:62px 1fr;gap:9px 14px;
+      font-size:.84rem;line-height:1.6;
+    }
+    .program dt{color:var(--muted);font-size:.76rem;letter-spacing:.04em;padding-top:1px}
+    .program dd{color:var(--ink-2);margin:0;word-break:keep-all}
+    .program .ask{
+      margin-top:auto;padding-top:22px;
+      display:inline-flex;align-items:center;gap:7px;
+      font-size:.85rem;font-weight:600;color:var(--ink);letter-spacing:-0.01em;
+      align-self:flex-start;
+    }
+    .program .ask .arw{transition:transform .25s var(--ease)}
+    .program .ask:hover{color:var(--accent)}
+    .program .ask:hover .arw{transform:translateX(4px)}
+    .program-note{margin-top:22px;font-size:.84rem;color:var(--muted);line-height:1.8;word-break:keep-all}
+
+    /* ============================================================
+       Process
+       ============================================================ */
+    .process{
+      display:grid;grid-template-columns:repeat(4,1fr);gap:0;
+      margin-top:44px;border-top:1px solid var(--ink);
+    }
+    .step{
+      position:relative;padding:26px 26px 0 0;
+      border-right:1px solid var(--line-soft);
+    }
+    .step + .step{padding-left:26px}
+    .step:last-child{border-right:0}
+    .step .n{
+      display:flex;align-items:center;justify-content:center;
+      width:30px;height:30px;border-radius:50%;
+      border:1px solid var(--line);background:var(--paper);
+      font-size:.76rem;font-weight:600;color:var(--ink);
+      margin-top:-41px;margin-bottom:20px;
+    }
+    .step.on .n{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+    .step h3{font-family:var(--serif);font-size:1.06rem;font-weight:500;color:var(--ink);letter-spacing:-0.02em}
+    .step p{margin-top:8px;font-size:.86rem;color:var(--muted);line-height:1.75;word-break:keep-all}
+
+    /* ============================================================
+       Mini lesson
+       ============================================================ */
+    .lesson{
+      margin-top:40px;border:1px solid var(--line);border-radius:var(--r);
+      background:var(--white);overflow:hidden;
+    }
+    .lesson-head{
+      display:flex;align-items:flex-start;justify-content:space-between;gap:24px;
+      padding:26px 28px;flex-wrap:wrap;
+      border-bottom:1px solid var(--line-soft);
+    }
+    .lesson-head h3{font-family:var(--serif);font-size:1.2rem;font-weight:500;color:var(--ink);letter-spacing:-0.025em}
+    .lesson-head p{margin-top:8px;font-size:.88rem;color:var(--muted)}
+    .tabs{display:inline-flex;border:1px solid var(--line);border-radius:100px;padding:3px;background:var(--paper)}
+    .tab{
+      padding:7px 18px;border-radius:100px;font-size:.82rem;color:var(--muted);
+      transition:all .22s var(--ease);
+    }
+    .tab.on{background:var(--ink);color:var(--paper);font-weight:600}
+    .lesson-screen{
+      background:#101318;color:#E9E7E1;
+      padding:34px 30px;min-height:158px;
+      font-family:var(--mono);font-size:.9rem;line-height:1.85;
+      position:relative;display:flex;flex-direction:column;justify-content:center;
+    }
+    .lesson-screen::before{
+      content:"PROMPT";position:absolute;top:16px;left:30px;
+      font-family:var(--sans);font-size:.62rem;letter-spacing:.24em;color:rgba(233,231,225,.35);
+    }
+    .lesson-screen .pre{color:#7FB2FF;font-family:var(--mono);margin-right:8px;opacity:.8}
+    #lessonText{white-space:pre-wrap;word-break:keep-all;tab-size:2}
+    .caret{display:inline-block;width:7px;height:1.05em;background:#7FB2FF;vertical-align:-2px;margin-left:2px;animation:blink 1s steps(2) infinite}
+    @keyframes blink{50%{opacity:0}}
+    .lesson-foot{
+      display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;
+      padding:18px 28px;border-top:1px solid var(--line-soft);
+    }
+    .points{display:flex;flex-wrap:wrap;gap:7px;opacity:0;transform:translateY(4px);transition:opacity .4s var(--ease),transform .4s var(--ease)}
+    .points.show{opacity:1;transform:none}
+    .points .chip{font-size:.74rem;padding:5px 10px;background:var(--paper)}
+    .lesson-foot .hint{font-size:.78rem;color:var(--muted)}
+
+    /* ============================================================
+       Highlights
+       ============================================================ */
+    .hl-grid{
+      display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:40px;
+    }
+    .hl{
+      display:flex;flex-direction:column;
+      background:var(--white);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
+      transition:transform .35s var(--ease),box-shadow .35s var(--ease);
+    }
+    .hl:hover{transform:translateY(-3px);box-shadow:0 26px 50px -38px rgba(20,22,27,.5)}
+    .hl-media{overflow:hidden;background:var(--paper-2);position:relative}
+    .hl-media img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease);cursor:zoom-in}
+    .hl:hover .hl-media img{transform:scale(1.03)}
+    .hl-media .zoom-eyebrow{
+      position:absolute;left:12px;bottom:12px;
+      font-size:.66rem;letter-spacing:.08em;color:#fff;
+      background:rgba(20,22,27,.62);backdrop-filter:blur(4px);
+      padding:4px 9px;border-radius:2px;opacity:0;transition:opacity .3s var(--ease);
+    }
+    .hl:hover .zoom-eyebrow{opacity:1}
+    .hl-body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+    .hl-body h3{font-family:var(--serif);font-size:1.1rem;font-weight:500;color:var(--ink);letter-spacing:-0.02em;line-height:1.5}
+    .hl-body p{margin-top:9px;font-size:.87rem;line-height:1.75;color:var(--body);word-break:keep-all}
+    .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+    .tags span{
+      font-size:.7rem;color:var(--muted);border:1px solid var(--line-soft);
+      padding:3px 8px;border-radius:2px;background:var(--paper);
+    }
+    .hl.feature{grid-column:span 6;display:grid;grid-template-columns:1.05fr 1fr}
+    .hl.feature .hl-media{aspect-ratio:auto;min-height:340px;height:100%}
+    .hl.feature .hl-body{justify-content:center;padding:38px 40px}
+    .hl.feature .hl-body h3{font-size:1.5rem}
+    .hl.feature .hl-body p{font-size:.94rem;margin-top:12px}
+    .hl.third{grid-column:span 2}
+    .hl.third .hl-media{aspect-ratio:16/10}
+    .hl.half{grid-column:span 3}
+    .hl.half .hl-media{aspect-ratio:16/9}
+    .hl-body h3,.hl-body p{word-break:keep-all}
+    .hl.light .hl-body{background:transparent}
+    .hl-panel.light{
+      background:linear-gradient(160deg,#F2EEE6,#E9E4D9);color:var(--ink);
+      border-bottom:1px solid var(--line);
+    }
+    .hl-panel.light::after{background:radial-gradient(circle,rgba(27,68,216,.16),transparent 68%)}
+    .hl-panel.light .panel-kicker{color:var(--muted)}
+    .hl-panel.light .panel-big{color:var(--ink);font-size:clamp(1.1rem,1.7vw,1.32rem);line-height:1.5}
+    .hl-panel.light .panel-sub{color:var(--muted);font-size:.74rem}
+    .hl.third .hl-panel{aspect-ratio:16/10}
+    .hl-panel.light{padding:20px 22px;gap:8px}
+    .hl-panel{
+      aspect-ratio:16/9;background:var(--ink);color:var(--paper);
+      display:flex;flex-direction:column;justify-content:space-between;gap:14px;
+      padding:26px 28px;position:relative;overflow:hidden;
+    }
+    .hl-panel::after{
+      content:"";position:absolute;right:-40px;bottom:-60px;width:200px;height:200px;border-radius:50%;
+      background:radial-gradient(circle,rgba(88,120,255,.35),transparent 68%);
+      pointer-events:none;
+    }
+    .hl-panel .panel-kicker{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(247,245,240,.55)}
+    .hl-panel .panel-big{font-family:var(--serif);font-weight:500;font-size:clamp(1.7rem,3.2vw,2.3rem);line-height:1.28;letter-spacing:-0.04em;color:#fff}
+    .hl-panel .panel-sub{font-size:.78rem;color:rgba(247,245,240,.6);letter-spacing:.02em}
+    .video-link{
+      display:inline-flex;align-items:center;gap:8px;margin-top:16px;
+      font-size:.84rem;font-weight:600;color:var(--ink);
+      border-bottom:1px solid var(--ink);padding-bottom:3px;align-self:flex-start;
+      transition:color .2s var(--ease),border-color .2s var(--ease);
+    }
+    .video-link:hover{color:var(--accent);border-color:var(--accent)}
+
+    .sub-head{
+      display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;
+      margin:56px 0 20px;padding-top:26px;border-top:1px solid var(--line);
+      font-family:var(--serif);font-size:1.06rem;font-weight:500;color:var(--ink);letter-spacing:-0.02em;
+    }
+    .sub-head em{font-style:normal;font-family:var(--sans);font-size:.76rem;color:var(--muted);letter-spacing:.02em}
+
+    .posters{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .poster{display:flex;flex-direction:column;gap:12px}
+    .poster-thumb{
+      position:relative;border:1px solid var(--line);background:var(--white);padding:8px;border-radius:var(--r);
+      overflow:hidden;transition:transform .4s var(--ease),box-shadow .4s var(--ease);
+    }
+    .poster-thumb img{width:100%;aspect-ratio:3/4;object-fit:cover;cursor:zoom-in;border-radius:1px}
+    .poster:hover .poster-thumb{transform:translateY(-3px);box-shadow:0 22px 44px -34px rgba(20,22,27,.55)}
+    .poster-cap{font-size:.82rem;color:var(--ink-2);line-height:1.5;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+    .poster-cap em{font-style:normal;font-size:.74rem;color:var(--muted);font-variant-numeric:tabular-nums}
+    .poster-tile{
+      flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;
+      border:1px dashed var(--line);border-radius:var(--r);
+      background:linear-gradient(160deg,#F2EEE6,#E7E2D7);
+      padding:26px 20px;min-height:100%;
+      font-size:.82rem;color:var(--ink-2);line-height:1.85;word-break:keep-all;
+    }
+    .poster-tile::before{content:"AI MUSICAL";font-size:.6rem;letter-spacing:.22em;color:var(--muted)}
+    .caption-note{margin-top:18px;font-size:.78rem;color:var(--muted)}
+
+    /* ============================================================
+       About
+       ============================================================ */
+    .about-grid{display:grid;grid-template-columns:.72fr 1.28fr;gap:clamp(32px,5vw,72px);align-items:start;margin-top:12px}
+    .about-side{position:sticky;top:104px}
+    .about-photo{border:1px solid var(--line);padding:8px;background:var(--white);border-radius:var(--r);margin-top:28px}
+    .about-photo img{width:100%;aspect-ratio:1/1;object-fit:cover;cursor:zoom-in;filter:saturate(.98)}
+    .about-photo figcaption{padding:10px 2px 0;font-size:.72rem;color:var(--muted)}
+    .about-text p{font-size:.98rem;line-height:1.95;color:var(--body);margin-bottom:18px;word-break:keep-all}
+    .about-text p.lead{
+      font-family:var(--serif);font-size:clamp(1.12rem,1.7vw,1.32rem);line-height:1.8;
+      color:var(--ink);letter-spacing:-0.02em;margin-bottom:26px;
+    }
+    .about-sign{
+      margin-top:30px;padding-top:20px;border-top:1px solid var(--line);
+      display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+    }
+    .about-sign .who{font-family:var(--serif);font-size:1.06rem;color:var(--ink);letter-spacing:-0.02em}
+    .about-sign .role{font-size:.76rem;color:var(--muted);letter-spacing:.06em}
+
+    /* ============================================================
+       Expertise
+       ============================================================ */
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:38px}
+    .skill{
+      background:var(--white);border:1px solid var(--line);border-radius:var(--r);
+      padding:24px 24px 22px;display:flex;flex-direction:column;gap:16px;
+      transition:border-color .3s var(--ease),transform .3s var(--ease);
+    }
+    .skill:hover{border-color:var(--paper-3);transform:translateY(-2px)}
+    .skill-top{display:flex;align-items:center;gap:11px}
+    .skill-ic{
+      width:30px;height:30px;flex:none;display:flex;align-items:center;justify-content:center;
+      border:1px solid var(--line);border-radius:2px;color:var(--ink);background:var(--paper);
+    }
+    .skill-ic svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .skill h3{font-size:.96rem;font-weight:600;color:var(--ink);letter-spacing:-0.015em;line-height:1.5;word-break:keep-all}
+    .skill .tags{margin-top:auto}
+
+    /* ============================================================
+       Career
+       ============================================================ */
+    .timeline{margin-top:40px;border-top:1px solid var(--line)}
+    .titem{
+      display:grid;grid-template-columns:132px 1fr;gap:clamp(18px,3vw,40px);
+      padding:26px 0;border-bottom:1px solid var(--line-soft);
+      position:relative;
+    }
+    .titem::before{
+      content:"";position:absolute;left:calc(132px + clamp(9px,1.5vw,20px));top:0;bottom:0;width:1px;
+      background:var(--line-soft);display:none;
+    }
+    .titem .yr{
+      font-size:.8rem;letter-spacing:.04em;color:var(--muted);font-variant-numeric:tabular-nums;
+      padding-top:4px;white-space:nowrap;
+    }
+    .titem.now .yr{color:var(--accent);font-weight:600}
+    .titem .body h3{
+      font-family:var(--serif);font-size:1.1rem;font-weight:500;color:var(--ink);
+      letter-spacing:-0.02em;line-height:1.5;word-break:keep-all;
+    }
+    .titem .body p{margin-top:7px;font-size:.88rem;color:var(--body);line-height:1.75;word-break:keep-all}
+    .career-note{
+      margin-top:20px;font-size:.78rem;color:var(--muted);line-height:1.7;
+      padding:14px 18px;border-left:2px solid var(--line);background:rgba(255,255,255,.45);
+    }
+
+    /* ============================================================
+       Press
+       ============================================================ */
+    .press{margin-top:36px;border-top:1px solid var(--line)}
+    .press-item{
+      display:grid;grid-template-columns:120px 1fr 24px;gap:clamp(14px,3vw,32px);align-items:center;
+      padding:22px 0;border-bottom:1px solid var(--line-soft);
+      transition:padding-left .3s var(--ease),background .3s var(--ease);
+    }
+    .press-item:hover{padding-left:10px}
+    .outlet{font-size:.78rem;color:var(--muted);letter-spacing:.02em}
+    .press-title{font-size:.94rem;color:var(--ink-2);line-height:1.6;font-weight:450;word-break:keep-all;display:flex;flex-wrap:wrap;align-items:baseline;gap:10px}
+    .press-title .date{font-size:.74rem;color:var(--muted);font-variant-numeric:tabular-nums}
+    .press-item:hover .press-title{color:var(--ink)}
+    .arrow{color:var(--muted);transition:transform .3s var(--ease),color .3s var(--ease);font-size:.9rem;text-align:right}
+    .press-item:hover .arrow{transform:translate(3px,-3px);color:var(--accent)}
+
+    /* ============================================================
+       FAQ
+       ============================================================ */
+    .faq{margin-top:36px;border-top:1px solid var(--line)}
+    .faq details{border-bottom:1px solid var(--line-soft)}
+    .faq summary{
+      display:flex;align-items:center;gap:18px;justify-content:space-between;
+      padding:22px 0;cursor:pointer;list-style:none;
+      font-size:.98rem;font-weight:500;color:var(--ink);letter-spacing:-0.01em;
+      transition:color .2s var(--ease);
+    }
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary:hover{color:var(--accent)}
+    .faq .q-mark{font-size:.72rem;color:var(--muted);font-variant-numeric:tabular-nums;flex:none;width:26px}
+    .faq .q-text{flex:1;word-break:keep-all}
+    .faq .plus{position:relative;width:14px;height:14px;flex:none}
+    .faq .plus::before,.faq .plus::after{content:"";position:absolute;background:var(--ink);transition:transform .3s var(--ease),background .3s}
+    .faq .plus::before{left:0;top:6.5px;width:14px;height:1px}
+    .faq .plus::after{top:0;left:6.5px;width:1px;height:14px}
+    .faq details[open] .plus::after{transform:scaleY(0)}
+    .faq details[open] .plus::before{background:var(--accent)}
+    .faq .a{
+      padding:0 0 26px 44px;font-size:.92rem;line-height:1.85;color:var(--body);
+      max-width:760px;word-break:keep-all;
+    }
+
+    /* ============================================================
+       Vision
+       ============================================================ */
+    .vision{
+      background:var(--ink);color:var(--paper);
+      padding:clamp(60px,9vw,110px) 0;position:relative;overflow:hidden;
+    }
+    .vision::before{
+      content:"";position:absolute;inset:0;pointer-events:none;
+      background:radial-gradient(700px 320px at 20% 0%, rgba(88,120,255,.18), transparent 65%);
+    }
+    .vision-inner{position:relative;max-width:900px}
+    .vision .mark{
+      font-family:var(--serif);font-size:3.4rem;line-height:1;color:rgba(247,245,240,.28);margin-bottom:8px;
+    }
+    .vision blockquote{
+      margin:0;font-family:var(--serif);font-weight:400;
+      font-size:clamp(1.5rem,3.4vw,2.5rem);line-height:1.5;letter-spacing:-0.035em;color:#fff;
+      word-break:keep-all;
+    }
+    .vision p{margin-top:26px;max-width:600px;font-size:.94rem;line-height:1.9;color:rgba(247,245,240,.62);word-break:keep-all}
+
+    /* ============================================================
+       Contact
+       ============================================================ */
+    .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,64px);align-items:start;margin-top:40px}
+    .contact-card{border-top:2px solid var(--ink);padding-top:26px}
+    .contact-card h3{
+      font-family:var(--serif);font-size:clamp(1.25rem,2.2vw,1.6rem);font-weight:500;
+      color:var(--ink);letter-spacing:-0.03em;line-height:1.5;word-break:keep-all;
+    }
+    .contact-card p{margin-top:12px;font-size:.93rem;color:var(--body);line-height:1.85;word-break:keep-all}
+    .contact-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+    .contact-list{display:flex;flex-direction:column}
+    .contact-row{
+      display:flex;align-items:center;gap:14px;
+      padding:18px 0;border-bottom:1px solid var(--line-soft);
+      color:var(--ink-2);font-size:.95rem;
+      transition:color .2s var(--ease);
+      text-align:left;width:100%;
+    }
+    .contact-row:first-child{border-top:1px solid var(--line-soft)}
+    .contact-row .ic{width:18px;height:18px;flex:none;color:var(--muted);display:flex;align-items:center;justify-content:center}
+    .contact-row .ic svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .contact-row .val{flex:1}
+    .contact-row .hint{font-size:.74rem;color:var(--muted);letter-spacing:.02em}
+    .contact-row:hover{color:var(--accent)}
+    .contact-row:hover .hint{color:var(--accent)}
+
+    /* ============================================================
+       Footer
+       ============================================================ */
+    footer{border-top:1px solid var(--line);padding:44px 0 48px;background:var(--paper)}
+    .foot-top{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:baseline}
+    .foot-brand{font-family:var(--serif);font-size:1.1rem;color:var(--ink);letter-spacing:-0.02em}
+    .foot-links{display:flex;gap:20px;flex-wrap:wrap}
+    .foot-links a{font-size:.82rem;color:var(--muted);transition:color .2s}
+    .foot-links a:hover{color:var(--ink)}
+    .foot-copy{margin-top:26px;padding-top:22px;border-top:1px solid var(--line-soft)}
+    .foot-copy p{font-size:.76rem;color:var(--muted);line-height:1.8;word-break:keep-all}
+    .foot-copy p + p{margin-top:8px}
+
+    /* ============================================================
+       Back to top
+       ============================================================ */
+    .totop{
+      position:fixed;right:22px;bottom:22px;z-index:80;
+      width:44px;height:44px;border-radius:50%;
+      background:var(--ink);color:var(--paper);
+      display:flex;align-items:center;justify-content:center;
+      opacity:0;visibility:hidden;transform:translateY(10px);
+      transition:opacity .3s var(--ease),transform .3s var(--ease),visibility .3s;
+      box-shadow:0 14px 30px -18px rgba(20,22,27,.8);
+    }
+    .totop.show{opacity:1;visibility:visible;transform:none}
+    .totop:hover{background:var(--accent)}
+
+    /* ============================================================
+       Lightbox / video / toast / dialog
+       ============================================================ */
+    .lb{
+      position:fixed;inset:0;z-index:200;display:none;
+      background:rgba(10,11,14,.97);
+      -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+      flex-direction:column;
+    }
+    .lb.open{display:flex}
+    .lb-stage{
+      flex:1;display:flex;align-items:center;justify-content:center;
+      overflow:hidden;padding:52px 20px 8px;touch-action:none;
+    }
+    .lb-stage img{
+      max-width:min(94vw,1100px);max-height:calc(100vh - 150px);
+      object-fit:contain;transform-origin:center center;
+      transition:transform .18s var(--ease);
+      cursor:grab;
+    }
+    .lb-stage img.zoomed{cursor:grab;transition:none}
+    .lb-bar{
+      display:flex;align-items:center;justify-content:space-between;gap:16px;
+      padding:14px clamp(16px,4vw,32px) 18px;color:#E9E7E1;font-size:.82rem;
+    }
+    .lb-cap{flex:1;text-align:center;color:rgba(233,231,225,.9)}
+    .lb-count{font-variant-numeric:tabular-nums;color:rgba(233,231,225,.55);font-size:.76rem;min-width:54px;text-align:right}
+    .lb-btn{
+      width:40px;height:40px;border-radius:50%;
+      border:1px solid rgba(255,255,255,.18);color:#fff;
+      display:flex;align-items:center;justify-content:center;font-size:1.1rem;
+      transition:background .2s,border-color .2s;
+    }
+    .lb-btn:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4)}
+    .lb-tools{display:flex;gap:8px;min-width:120px;justify-content:flex-start}
+    .lb-close{position:absolute;top:14px;right:14px;z-index:2}
+    .lb-nav{position:absolute;top:50%;transform:translateY(-50%);z-index:2}
+    .lb-prev{left:14px}
+    .lb-next{right:14px}
+    .lb-hint{position:absolute;bottom:0;left:0;right:0;text-align:center;font-size:.7rem;color:rgba(233,231,225,.38);padding-bottom:6px}
+
+    .modal{
+      position:fixed;inset:0;z-index:210;display:none;
+      align-items:center;justify-content:center;padding:24px;
+      background:rgba(10,11,14,.9);backdrop-filter:blur(6px);
+    }
+    .modal.open{display:flex}
+    .modal-inner{
+      position:relative;width:min(960px,100%);background:#0E1014;border-radius:var(--r);
+      border:1px solid rgba(255,255,255,.12);overflow:hidden;
+    }
+    .modal-inner .ratio{position:relative;padding-top:56.25%}
+    .modal-inner iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .modal-close{
+      position:absolute;top:-46px;right:0;width:36px;height:36px;border-radius:50%;
+      border:1px solid rgba(255,255,255,.25);color:#fff;display:flex;align-items:center;justify-content:center;
+      background:rgba(255,255,255,.06);
+    }
+    .modal-out{display:block;padding:12px 16px;font-size:.78rem;color:rgba(233,231,225,.7);text-align:right}
+    .modal-out:hover{color:#fff}
+
+    .dialog{
+      position:fixed;inset:0;z-index:220;display:none;
+      align-items:flex-start;justify-content:center;padding:28px 18px 40px;
+      background:rgba(10,11,14,.72);backdrop-filter:blur(6px);overflow-y:auto;
+    }
+    .dialog.open{display:flex}
+    .dialog-inner{
+      position:relative;width:min(660px,100%);background:var(--paper);
+      border-radius:var(--r);border:1px solid var(--line);padding:34px clamp(20px,4vw,36px) 30px;
+      box-shadow:0 40px 80px -40px rgba(0,0,0,.6);margin:auto;
+    }
+    .dialog-close{
+      position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;
+      border:1px solid var(--line);color:var(--ink);display:flex;align-items:center;justify-content:center;font-size:1.1rem;
+    }
+    .dialog h3{font-family:var(--serif);font-size:1.4rem;font-weight:500;color:var(--ink);letter-spacing:-0.03em}
+    .dialog .lead{margin-top:8px;font-size:.86rem;color:var(--muted);line-height:1.7}
+    .form{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .field{display:flex;flex-direction:column;gap:7px}
+    .field.full{grid-column:1/-1}
+    .field label{font-size:.76rem;color:var(--muted);letter-spacing:.02em}
+    .field label b{color:var(--accent);font-weight:600}
+    .field input,.field select,.field textarea{
+      font:inherit;font-size:.9rem;color:var(--ink);
+      background:var(--white);border:1px solid var(--line);border-radius:2px;
+      padding:11px 12px;width:100%;
+      transition:border-color .2s var(--ease),box-shadow .2s var(--ease);
+    }
+    .field textarea{resize:vertical;min-height:96px;line-height:1.7}
+    .field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--accent);box-shadow:0 0 0 3px rgba(27,68,216,.12)}
+    .form-foot{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:6px}
+    .form-note{font-size:.74rem;color:var(--muted);line-height:1.6}
+    .form-status{grid-column:1/-1;font-size:.82rem;color:var(--accent);min-height:0}
+    .form-status:empty{display:none}
+
+    .toast{
+      position:fixed;left:50%;bottom:30px;transform:translate(-50%,18px);
+      background:var(--ink);color:var(--paper);
+      padding:12px 20px;border-radius:100px;font-size:.85rem;
+      opacity:0;visibility:hidden;transition:all .3s var(--ease);z-index:300;
+      box-shadow:0 18px 40px -22px rgba(20,22,27,.8);
+    }
+    .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+    /* ============================================================
+       Reveal
+       ============================================================ */
+    .rv{opacity:0;transform:translateY(16px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+    .rv.in{opacity:1;transform:none}
+    @media (prefers-reduced-motion:reduce){
+      .rv{opacity:1;transform:none;transition:none}
+      .caret{animation:none}
+    }
+
+    /* ============================================================
+       Responsive
+       ============================================================ */
+    @media (max-width:1080px){
+      .nav{gap:22px}
+      .nav a{font-size:.85rem}
+      .hero-grid{grid-template-columns:1fr 1fr;gap:40px}
+      .hl.feature{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width:920px){
+      .nav{display:none}
+      .topbar .btn{display:none}
+      .burger{display:flex}
+      .hero-grid{grid-template-columns:1fr;gap:44px}
+      .hero-media{max-width:520px}
+      .hero-note{left:auto;right:14px;bottom:-16px}
+      .stats{grid-template-columns:repeat(2,1fr)}
+      .stat{border-bottom:1px solid var(--line-soft);padding:26px 20px 24px 0}
+      .stat:nth-child(1),.stat:nth-child(2){border-bottom:1px solid var(--line-soft)}
+      .stat:nth-child(2){border-right:0;padding-left:20px}
+      .stat:nth-child(3){padding-left:0}
+      .stat:nth-child(4){border-right:0;padding-left:20px}
+      .stat:nth-child(3),.stat:nth-child(4){border-bottom:0;padding-top:26px}
+      .why-grid{grid-template-columns:1fr}
+      .why-card{border-right:0;border-bottom:1px solid var(--line-soft);padding:26px 0 !important}
+      .why-card:last-child{border-bottom:0}
+      .process{grid-template-columns:repeat(2,1fr);border-top:0}
+      .step{border-top:1px solid var(--ink);padding:26px 20px 26px 0;border-right:1px solid var(--line-soft)}
+      .step:nth-child(2){border-right:0;padding-left:20px}
+      .step:nth-child(3){padding-left:0}
+      .step:nth-child(4){border-right:0;padding-left:20px}
+      .step .n{margin-top:-42px}
+      .hl-grid{grid-template-columns:repeat(2,1fr)}
+      .hl.feature{grid-column:span 2;grid-template-columns:1fr}
+      .hl.feature .hl-media{min-height:0;aspect-ratio:16/10}
+      .hl.feature .hl-body{padding:26px 26px 28px}
+      .hl.third,.hl.half{grid-column:span 1}
+      .hl.half .hl-media,.hl.third .hl-media{aspect-ratio:16/11}
+      .posters{grid-template-columns:repeat(2,1fr)}
+      .about-grid{grid-template-columns:1fr}
+      .about-side{position:static;display:flex;gap:24px;align-items:flex-start}
+      .about-photo{max-width:220px;margin-top:0}
+      .skills{grid-template-columns:repeat(2,1fr)}
+      .contact-grid{grid-template-columns:1fr}
+      .press-item{grid-template-columns:100px 1fr 20px}
+    }
+    @media (max-width:620px){
+      .topbar-inner{height:64px}
+      .mobile-menu{inset:64px 0 0}
+      .brand em{display:none}
+      h1{font-size:clamp(1.9rem,8.4vw,2.5rem);line-height:1.3}
+      .hero{padding-top:34px}
+      .hero-cta{flex-direction:column;align-items:stretch}
+      .hero-cta .btn{width:100%}
+      .hero-note{position:static;margin-top:14px;max-width:none;display:flex;align-items:center;gap:14px}
+      .hero-note .n{font-size:1.3rem}
+      .hero-note .l{margin-top:0}
+      .clients{gap:14px}
+      .clients .lbl{padding-right:0;border-right:0;width:100%}
+      .clients .items{gap:8px 18px}
+      .stats{grid-template-columns:1fr 1fr}
+      .stat .num{font-size:1.9rem}
+      .program-grid{grid-template-columns:1fr}
+      .program{padding:24px 22px}
+      .program dl{grid-template-columns:56px 1fr}
+      .lesson-head{padding:22px}
+      .lesson-screen{padding:30px 22px;font-size:.82rem}
+      .lesson-screen::before{left:22px}
+      .lesson-foot{padding:16px 22px}
+      .hl-grid{grid-template-columns:1fr;gap:14px}
+      .hl.feature{grid-column:span 1}
+      .posters{grid-template-columns:1fr 1fr;gap:12px}
+      .poster-cap{font-size:.76rem}
+      .about-side{display:block}
+      .about-photo{max-width:200px;margin-top:22px}
+      .skills{grid-template-columns:1fr}
+      .titem{grid-template-columns:1fr;gap:6px;padding:22px 0}
+      .titem .yr{font-size:.74rem}
+      .press-item{grid-template-columns:1fr 18px;gap:6px 12px;padding:18px 0}
+      .press-item .outlet{grid-column:1}
+      .press-item .press-title{grid-column:1;grid-row:2}
+      .press-item .arrow{grid-row:1/3;grid-column:2;align-self:center}
+      .faq .a{padding-left:0;padding-top:2px}
+      .faq summary{gap:10px;font-size:.92rem}
+      .form{grid-template-columns:1fr}
+      .dialog{padding:14px 12px 30px}
+      .lb-nav{display:none}
+      .lb-stage{padding:44px 8px 4px}
+      .lb-tools{min-width:96px}
+      .lb-count{min-width:44px}
+      .lb-cap{font-size:.76rem}
+      .lb-hint{display:none}
+      .totop{right:14px;bottom:14px;width:40px;height:40px}
+      .vision .mark{font-size:2.6rem}
+    }
+  </style>
+  <noscript><style>.rv{opacity:1 !important;transform:none !important}.points{opacity:1 !important;transform:none !important}</style></noscript>
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <div class="progress" id="progress"></div>
+
+  <header class="topbar" id="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="유혁상 홈">유혁상<em>AI Creator</em></a>
+
+      <nav class="nav" id="nav" aria-label="주요 섹션">
+        <a href="#programs">강의</a>
+        <a href="#highlights">사례</a>
+        <a href="#about">소개</a>
+        <a href="#career">경력</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">연락처</a>
+      </nav>
+
+      <button class="btn small" type="button" data-inquiry>
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5zM3.5 6.8 12 13l8.5-6.2"/></svg>
+        강의 문의
+      </button>
+
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="메뉴 열기">
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#programs">강의 <span>PROGRAMS</span></a>
+    <a href="#highlights">사례 <span>HIGHLIGHTS</span></a>
+    <a href="#about">소개 <span>ABOUT</span></a>
+    <a href="#career">경력 <span>CAREER</span></a>
+    <a href="#faq">FAQ <span>FAQ</span></a>
+    <a href="#contact">연락처 <span>CONTACT</span></a>
+    <button class="btn" type="button" data-inquiry>강의 문의하기</button>
+  </div>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="hero-eyebrow"><span class="dot"></span>AI CREATOR · 기업 AI 교육</span>
+            <h1>임원부터 실무진까지,<br>현업에 바로 쓰는 <span class="accent">AI 교육</span></h1>
+            <p class="hero-lead">
+              삼성전자·삼성생명·삼성화재·삼성물산·포스코 임직원을 가르쳐 온 경험으로,
+              복잡한 AI 기술을 일상의 언어로 풀어 <strong>조직에 맞게 설계</strong>합니다.
+            </p>
+            <div class="hero-cta">
+              <button class="btn" type="button" data-inquiry>
+                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5zM3.5 6.8 12 13l8.5-6.2"/></svg>
+                강의 문의하기
+              </button>
+              <a class="btn ghost" href="#programs">강의 프로그램 보기</a>
+            </div>
+            <div class="hero-tags">
+              <span class="chip">임원 1:1 튜터링</span>
+              <span class="chip">실습형 기업 강의</span>
+              <span class="chip">전국 출강</span>
+              <span class="chip">온라인 가능</span>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <figure class="portrait">
+              <img src="./assets/samsung-smartcity-badge.jpg" alt="유혁상 — 삼성전자 스마트시티 2캠퍼스에서" width="1120" height="1120" />
+              <figcaption class="portrait-cap">
+                <span><b>유혁상</b> · 배우 · 극작가 출신 AI 강사</span>
+                <span>2026</span>
+              </figcaption>
+            </figure>
+            <div class="hero-note">
+              <span class="n">700h+</span>
+              <span class="l">누적 강의 시간<br>임원 튜터링부터 100명 실습까지</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="clients">
+          <span class="lbl">출강 기업</span>
+          <div class="items">
+            <span>삼성전자</span><span>삼성생명</span><span>삼성화재</span><span>삼성물산</span><span>S사</span><span>포스코</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TRACK RECORD ================= -->
+    <section class="section first" id="results">
+      <div class="wrap">
+        <p class="eyebrow"><span class="idx">01</span> Track Record</p>
+        <div class="stats" id="stats">
+          <div class="stat rv">
+            <div class="num">700h+</div>
+            <span class="bar"></span>
+            <div class="lbl">누적 강의 시간</div>
+          </div>
+          <div class="stat rv">
+            <div class="num">3,000+</div>
+            <span class="bar"></span>
+            <div class="lbl">누적 수강 인원</div>
+          </div>
+          <div class="stat rv">
+            <div class="num">6개사+</div>
+            <span class="bar"></span>
+            <div class="lbl">출강 기업</div>
+          </div>
+          <div class="stat rv">
+            <div class="num">10,000+</div>
+            <span class="bar"></span>
+            <div class="lbl">축제 누적 관람객</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHY ================= -->
+    <section class="section" id="why">
+      <div class="wrap">
+        <p class="eyebrow"><span class="idx">02</span> Why</p>
+        <h2 class="h2">강의가 끝난 뒤에도 남는 것</h2>
+        <div class="why-grid">
+          <div class="why-card rv">
+            <span class="why-num">01</span>
+            <h3>무대에서 배운 전달력</h3>
+            <p>극작가이자 연출가로 무대를 만들어 왔습니다. 어려운 기술을 어려운 채로 전달하지 않습니다.</p>
+          </div>
+          <div class="why-card rv">
+            <span class="why-num">02</span>
+            <h3>결과물이 남는 실습</h3>
+            <p>듣고 끝나지 않습니다. 수강생 각자의 업무에 AI를 직접 적용해 보고 돌아갑니다.</p>
+          </div>
+          <div class="why-card rv">
+            <span class="why-num">03</span>
+            <h3>임원부터 대규모 실습까지</h3>
+            <p>1:1 임원 튜터링부터 80~100명 규모의 실습 강의까지 대상에 맞춰 진행합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROGRAMS ================= -->
+    <section class="section" id="programs">
+      <div class="wrap">
+        <p class="eyebrow"><span class="idx">03</span> Programs</p>
+        <h2 class="h2">교육 대상으로 과정을 찾아보세요</h2>
+
+        <div class="filter" id="filter" role="group" aria-label="교육 대상으로 과정 찾기">
+          <span class="lbl">누구를 위한 교육인가요?</span>
+          <button class="filter-btn on" type="button" data-filter="all" aria-pressed="true">전체</button>
+          <button class="filter-btn" type="button" data-filter="exec" aria-pressed="false">임원·보직자</button>
+          <button class="filter-btn" type="button" data-filter="staff" aria-pressed="false">실무진</button>
+          <button class="filter-btn" type="button" data-filter="new" aria-pressed="false">AI 입문</button>
+          <button class="filter-btn" type="button" data-filter="art" aria-pressed="false">문화예술</button>
+        </div>
+
+        <div class="program-grid" id="programGrid">
+          <article class="program rv" data-track="exec">
+            <div class="program-top">
+              <span class="program-num">01</span>
+              <span class="program-role">임원</span>
+            </div>
+            <h3>임원·보직자 AI 튜터링</h3>
+            <p>생성형 AI가 잘하는 일과 못하는 일을 짚고, 실무에 바로 적용할 수 있는 활용법을 직접 다뤄보며 익힙니다.</p>
+            <dl>
+              <dt>대상</dt><dd>임원, 보직자</dd>
+              <dt>실습</dt><dd>Gemini, NotebookLM, Codex</dd>
+              <dt>결과</dt><dd>내 업무에 맞는 AI 활용 시나리오</dd>
+              <dt>사례</dt><dd>포스코 본사 임원, 수원 삼성전자 보직자</dd>
+            </dl>
+            <button class="ask" type="button" data-inquiry data-program="임원·보직자 AI 튜터링" data-audience="임원, 보직자">이 과정 문의하기 <span class="arw">→</span></button>
+          </article>
+
+          <article class="program rv" data-track="staff">
+            <div class="program-top">
+              <span class="program-num">02</span>
+              <span class="program-role">실무진</span>
+            </div>
+            <h3>실무진 바이브 코딩 실습</h3>
+            <p>코드를 몰라도 원하는 결과물을 만들 수 있습니다. 업무 자동화 도구와 간단한 앱을 직접 완성해보는 실습형 과정입니다.</p>
+            <dl>
+              <dt>대상</dt><dd>실무진, 비개발자</dd>
+              <dt>실습</dt><dd>Claude Code, Codex</dd>
+              <dt>결과</dt><dd>직접 만든 업무 자동화 도구 또는 앱</dd>
+              <dt>사례</dt><dd>삼성생명·삼성화재·삼성물산·S사 Claude Code 실습</dd>
+            </dl>
+            <button class="ask" type="button" data-inquiry data-program="실무진 바이브 코딩 실습" data-audience="실무진">이 과정 문의하기 <span class="arw">→</span></button>
+          </article>
+
+          <article class="program rv" data-track="new">
+            <div class="program-top">
+              <span class="program-num">03</span>
+              <span class="program-role">입문</span>
+            </div>
+            <h3>AI 입문 — 개념부터 내 삶에 적용까지</h3>
+            <p>생성형 AI의 작동 원리를 비전공자의 언어로 풀어내, 막연한 불안과 과한 기대를 함께 걷어냅니다. 배운 도구는 각자의 업무와 일상에 바로 붙여봅니다.</p>
+            <dl>
+              <dt>대상</dt><dd>AI가 처음인 임직원</dd>
+              <dt>내용</dt><dd>AI 개념 및 이론, AI 툴 활용</dd>
+              <dt>결과</dt><dd>자기 상황에 맞는 활용 시나리오 설계</dd>
+            </dl>
+            <button class="ask" type="button" data-inquiry data-program="AI 입문" data-audience="AI가 처음인 임직원">이 과정 문의하기 <span class="arw">→</span></button>
+          </article>
+
+          <article class="program rv" data-track="art">
+            <div class="program-top">
+              <span class="program-num">04</span>
+              <span class="program-role">문화예술</span>
+            </div>
+            <h3>AI × 문화예술 융합 프로그램</h3>
+            <p>AI 기술과 문화예술을 결합해 스마트 공연을 직접 만들고 시연합니다. 공연과 축제를 만들어 온 현장 경험을 교육에 담았습니다.</p>
+            <dl>
+              <dt>대상</dt><dd>문화재단, 교육기관</dd>
+              <dt>결과</dt><dd>직접 제작한 공연과 시연</dd>
+              <dt>사례</dt><dd>안산문화재단, 초·중등학생 대상 공연 제작 지도</dd>
+            </dl>
+            <button class="ask" type="button" data-inquiry data-program="AI × 문화예술 융합 프로그램">이 과정 문의하기 <span class="arw">→</span></button>
+          </article>
+        </div>
+        <p class="program-note">1:1 튜터링부터 80~100명 규모의 실습형 강의까지 진행해 왔습니다. 교육 시간과 사용 도구는 조직 환경에 맞춰 함께 정합니다.</p>
+      </div>
+    </section>
+
+    <!-- ================= PROCESS ================= -->
+    <section class="section" id="process">
+      <div class="wrap">
+        <p class="eyebrow"><span class="idx">04</span> Process</p>
+        <h2 class="h2">문의에서 강의까지</h2>
+        <div class="process">
+          <div class="step rv"><span class="n">1</span><h3>문의</h3><p>대상, 인원, 희망 일정을 남겨주세요.</p></div>
+          <div class="step rv"><span class="n">2</span><h3>사전 협의</h3><p>교육 목적과 수강생 수준, 조직 환경을 확인합니다.</p></div>
+          <div class="step rv"><span class="n">3</span><h3>커리큘럼 설계</h3><p>조직 상황에 맞춰 내용과 실습 도구를 정합니다.</p></div>
+          <div class="step rv"><span class="n">4</span><h3>강의 진행</h3><p>오프라인 또는 실시간 화상으로 실습과 함께 진행합니다.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MINI LESSON ================= -->
+    <section class="section" id="lesson">
+      <div class="wrap">
+        <p class="eyebrow"><span class="idx">05</span> Mini Lesson</p>
+        <h2 class="h2">1분 맛보기 — 같은 일, 다른 결과</h2>
+        <div class="lesson rv">
+          <div class="lesson-head">
+            <div>
+              <h3>프롬프트 고도화, 1분 맛보기</h3>
+              <p>같은 일을 시켜도 요청하는 방식에 따라 결과가 달라집니다.</p>
+            </div>
+            <div class="tabs" role="group" aria-label="프롬프트 비교">
+              <button class="tab on" type="button" data-lesson="before" aria-pressed="true">Before</button>
+              <button class="tab" type="button" data-lesson="after" aria-pressed="false">After</button>
+            </div>
+          </div>
+          <div class="lesson-screen">
+            <span><span class="pre">&gt;</span><span id="lessonText">회의록 요약해줘.</span><span class="caret" aria-hidden="true"></span></span>
+          </div>
+          <div class="lesson-foot">
+            <div class="points" id="points">
+              <span class="chip">역할 지정</span><span class="chip">독자와 목적</span><span class="chip">출력 형식</span><span class="chip">추측 금지 조건</span>
+            </div>
+            <span class="hint">Before / After 를 눌러 비교해 보세요</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HIGHLIGHTS ================= -->
+    <section class="section" id="highlights">
+      <div class="wrap">
+        <p class="eyebrow"><span class="idx">06</span> Highlights</p>
+        <h2 class="h2">현장에서 만든 결과</h2>
+        <p class="h2-sub">기업 교육의 현장과, AI로 만든 축제·공연의 기록입니다. 이미지를 누르면 크게 볼 수 있습니다.</p>
+
+        <div class="hl-grid">
+          <article class="hl feature rv">
+            <div class="hl-media">
+              <img src="./assets/samsung-affiliate-ai-lecture.jpg" alt="삼성전자 스마트시티 2캠퍼스 — 유혁상 강사" width="1100" height="619" loading="lazy" data-zoom data-cap="삼성전자 스마트시티 2캠퍼스 · 2026" />
+            </div>
+            <div class="hl-body">
+              <h3>S사 스마트시티 2캠퍼스 · 기술 튜터</h3>
+              <p>S사 AX부문 워크숍에서 임직원 대상 AI 교육을 진행했습니다. 2026년 5월, 삼성전자 MX 사업부 스마트시티 2캠퍼스 워크숍의 기술 튜터로 참여했습니다.</p>
+              <div class="tags">
+                <span>S사</span><span>AX부문</span><span>스마트시티 2캠퍼스</span><span>2026</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="hl third rv">
+            <div class="hl-media">
+              <img src="./assets/posco-exec-ai-tutoring.jpg" alt="포스코 본사 임원 AI 튜터링" width="1100" height="619" loading="lazy" data-zoom data-cap="포스코 본사 임원 대상 AI 튜터링" />
+            </div>
+            <div class="hl-body">
+              <h3>포스코 임원 대상 AI 튜터</h3>
+              <p>포스코 임원진을 대상으로 AI 활용 역량 강의와 CODEX 실습을 진행하며, 실무에 바로 적용 가능한 AI 활용법을 전달했습니다.</p>
+              <div class="tags">
+                <span>포스코</span><span>CODEX</span><span>P-GPT</span><span>프롬프트 고도화</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="hl third light rv">
+            <div class="hl-panel light">
+              <span class="panel-kicker">출강 계열사</span>
+              <span class="panel-big">삼성전자 · 삼성생명<br>삼성화재 · 삼성물산 · S사</span>
+              <span class="panel-sub">Claude Code · Codex · Gemini 실습</span>
+            </div>
+            <div class="hl-body">
+              <h3>삼성 계열사 임직원 AI 강의</h3>
+              <p>삼성전자를 비롯해 삼성생명·삼성화재·삼성물산·S사 임직원을 대상으로 생성형 AI 실무와 Claude Code·Codex·Gemini 실습 교육을 진행했습니다.</p>
+              <div class="tags">
+                <span>삼성전자</span><span>삼성생명</span><span>삼성화재</span><span>삼성물산</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="hl third rv">
+            <div class="hl-media">
+              <img src="./assets/festival-scene.jpg" alt="제3회 술술 풀리는 A.I 축제 현장 — 부대표 유혁상" width="1680" height="945" loading="lazy" data-zoom data-cap="제3회 술술 풀리는 A.I 축제 · 예술창작집단 신사임당" />
+            </div>
+            <div class="hl-body">
+              <h3>술술 풀리는 A.I 축제</h3>
+              <p>생성형 AI 콘텐츠와 실물 로봇·드론쇼·VR 체험을 결합한 하이브리드 축제를 총감독으로서 기획·운영하며 강북구를 대표하는 축제 브랜드로 자리매김했습니다.</p>
+              <a class="video-link" href="https://www.youtube.com/watch?v=JiM-oZEq188" target="_blank" rel="noopener" data-video="JiM-oZEq188">▶ 제3회 축제 스케치 영상</a>
+              <div class="tags">
+                <span>강북구 최초 AI FESTIVAL</span><span>3년 연속</span><span>서울시 민간축제</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="hl half rv">
+            <div class="hl-media">
+              <img src="./assets/ansan-ai-digital-performance.jpg" alt="안산 예술의전당 AI 디지털 스마트 공연 제작 프로젝트" width="1100" height="619" loading="lazy" data-zoom data-cap="안산 예술의전당 AI 디지털 스마트 공연 제작 프로젝트" />
+            </div>
+            <div class="hl-body">
+              <h3>AI 디지털 스마트 공연 프로젝트</h3>
+              <p>안산문화재단 주최로 안산 예술의전당에서 초·중등학생 대상 AI×문화예술 융합 스마트 공연 제작을 지도하고 성공적으로 시연을 마쳤습니다.</p>
+              <div class="tags">
+                <span>안산문화재단</span><span>안산 예술의전당</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="hl half rv">
+            <div class="hl-panel">
+              <span class="panel-kicker">예술창작집단 신사임당</span>
+              <span class="panel-big">부대표<br>5년차</span>
+              <span class="panel-sub">극작 · 연출 · 축제 기획</span>
+            </div>
+            <div class="hl-body">
+              <h3>예술창작집단 신사임당 · 부대표</h3>
+              <p>5년간 팀을 이끌며 극작·연출·기획을 맡아 왔습니다. AI 뮤지컬과 지역 축제를 무대에 올리고, 관객의 언어로 기술을 번역하는 일을 해 왔습니다.</p>
+              <div class="tags">
+                <span>신사임당</span><span>부대표 5년차</span><span>극작 · 연출</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="sub-head">축제 포스터 아카이브 <em>서울시 민간축제 지원사업 · 디지털 아트 디렉션 참여작</em></h3>
+        <div class="posters">
+          <div class="poster rv">
+            <div class="poster-thumb"><img src="./assets/poster-3rd-sulsul-ai-festival.jpg" alt="제3회 술술 풀리는 A.I 축제 포스터" width="640" height="800" loading="lazy" data-zoom data-cap="제3회 술술 풀리는 A.I 축제 (2026)" /></div>
+            <span class="poster-cap"><span>제3회 A.I 축제</span><em>2026</em></span>
+          </div>
+          <div class="poster rv">
+            <div class="poster-thumb"><img src="./assets/poster-2nd-sulsul-ai-festival.jpg" alt="제2회 술술 풀리는 A.I 축제 포스터" width="640" height="903" loading="lazy" data-zoom data-cap="제2회 술술 풀리는 A.I 축제 (2025)" /></div>
+            <span class="poster-cap"><span>제2회 A.I 축제</span><em>2025</em></span>
+          </div>
+          <div class="poster rv">
+            <div class="poster-thumb"><img src="./assets/poster-2025-gyeongsu-yeon-family-festival.jpg" alt="2025 서울 경수연 가족축제 포스터" width="640" height="905" loading="lazy" data-zoom data-cap="2025 서울 경수연 가족축제" /></div>
+            <span class="poster-cap"><span>경수연 가족축제</span><em>2025</em></span>
+          </div>
+          <div class="poster rv">
+            <div class="poster-thumb"><img src="./assets/poster-2024-gyeongsu-yeon-family-festival.jpg" alt="2024 서울 경수연 가족축제 포스터" width="640" height="905" loading="lazy" data-zoom data-cap="2024 서울 경수연 가족축제" /></div>
+            <span class="poster-cap"><span>경수연 가족축제</span><em>2024</em></span>
+          </div>
+        </div>
+        <p class="caption-note">포스터를 누르면 확대됩니다.</p>
+
+        <h3 class="sub-head">AI 뮤지컬 포스터 <em>작사·작곡까지 전 과정을 AI로 제작한 창작 뮤지컬</em></h3>
+        <div class="posters">
+          <div class="poster rv">
+            <div class="poster-thumb"><img src="./assets/poster-ai-musical-haru.jpg" alt="AI 뮤지컬 하루 이야기 포스터" width="640" height="1094" loading="lazy" data-zoom data-cap="AI 뮤지컬 〈하루 이야기〉 (2025)" /></div>
+            <span class="poster-cap"><span>하루 이야기</span><em>2025</em></span>
+          </div>
+          <div class="poster rv">
+            <div class="poster-thumb"><img src="./assets/poster-ai-musical-robot-blackout.jpg" alt="긴급속보 로봇 방전사건 포스터" width="640" height="845" loading="lazy" data-zoom data-cap="AI 뮤지컬 〈긴급속보! 로봇 방전사건〉 (2026)" /></div>
+            <span class="poster-cap"><span>로봇 방전사건</span><em>2026</em></span>
+          </div>
+          <div class="poster rv">
+            <div class="poster-thumb"><img src="./assets/poster-100-year-post-office.jpg" alt="100년의 우체국 포스터" width="640" height="905" loading="lazy" data-zoom data-cap="삼각산 소나무 전설극 〈100년의 우체국〉 (2026)" /></div>
+            <span class="poster-cap"><span>100년의 우체국</span><em>2026</em></span>
+          </div>
+          <div class="poster rv">
+            <div class="poster-tile">작사·작곡을 포함한<br>전 과정을 AI로 제작한 창작 뮤지컬</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <p class="eyebrow"><span class="idx">07</span> About Me</p>
+        <div class="about-grid">
+          <div class="about-side">
+            <h2 class="h2">AI를 가르치기 전에,<br>사람의 언어를 먼저 배웠습니다</h2>
+            <figure class="about-photo">
+              <img src="./assets/profile-hyuksang.jpg" alt="유혁상 프로필 사진" width="420" height="420" loading="lazy" data-zoom data-cap="유혁상 · AI CREATOR" />
+              <figcaption>유혁상 · AI CREATOR</figcaption>
+            </figure>
+          </div>
+          <div class="about-text">
+            <p class="lead">안녕하세요, AI CREATOR 유혁상입니다.</p>
+            <p>복잡한 AI 기술을 일상의 언어와 예술로 풀어내는 강사로 활동하고 있습니다. 삼성전자, 삼성생명, 삼성화재, 삼성물산, S사, 포스코 등 대기업 임직원을 대상으로 생성형 AI 실무와 멀티에이전트 오케스트레이션을 가르쳐왔고, 서울시 민간축제의 AI 자문위원이자 총감독, 디지털 아트 디렉터로서 AI와 로봇, 예술을 결합한 콘텐츠를 직접 기획·제작하고 있습니다.</p>
+            <p>예술창작집단 신사임당의 부대표로서 5년간 팀을 이끌며, 극작가이자 연출가로 무대를 만들어왔습니다. 관객이 이해하지 못하면 그 공연은 실패라는 것을 현장에서 몸으로 배웠습니다. 어려운 기술을 어려운 채로 전달하지 않는 습관은 거기서 왔습니다.</p>
+            <p>5년 전부터 AI를 창작의 도구로 삼아 작품을 만들고 축제를 열어왔습니다. 작사·작곡을 포함한 전 과정을 AI로 제작한 AI 뮤지컬 〈하루 이야기〉, 〈긴급속보! 로봇 방전사건〉, 〈100년의 우체국〉을 무대에 올렸고, 안산 예술의전당에서 AI 융합 교육을 진행했습니다.</p>
+            <div class="about-sign">
+              <span class="who">유혁상</span>
+              <span class="role">AI CREATOR · 예술창작집단 신사임당 부대표</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERTISE ================= -->
+    <section class="section" id="expertise">
+      <div class="wrap">
+        <p class="eyebrow"><span class="idx">08</span> Expertise</p>
+        <h2 class="h2">가르치는 것, 만드는 것</h2>
+        <div class="skills">
+          <div class="skill rv">
+            <div class="skill-top">
+              <span class="skill-ic"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="3.2"/></svg></span>
+              <h3>생성형 AI 실무 교육</h3>
+            </div>
+            <div class="tags"><span>Gemini</span><span>NotebookLM</span><span>Codex</span></div>
+          </div>
+          <div class="skill rv">
+            <div class="skill-top">
+              <span class="skill-ic"><svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="2.4"/><circle cx="18" cy="7" r="2.4"/><circle cx="12" cy="17" r="2.4"/><path d="M8 8.6 10.6 15M16 8.6 13.4 15"/></svg></span>
+              <h3>멀티에이전트 오케스트레이션</h3>
+            </div>
+            <div class="tags"><span>Claude Code</span><span>Codex</span><span>Gemini</span></div>
+          </div>
+          <div class="skill rv">
+            <div class="skill-top">
+              <span class="skill-ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="1.5"/><path d="M3 9h18M8 18v2h8v-2"/></svg></span>
+              <h3>Claude · Canva AI 이미지 디자인</h3>
+            </div>
+            <div class="tags"><span>Claude</span><span>Canva</span></div>
+          </div>
+          <div class="skill rv">
+            <div class="skill-top">
+              <span class="skill-ic"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg></span>
+              <h3>AI × 로봇 융합 축제 기획</h3>
+            </div>
+            <div class="tags"><span>서울시 민간축제</span><span>로봇 · 드론 · VR</span></div>
+          </div>
+          <div class="skill rv">
+            <div class="skill-top">
+              <span class="skill-ic"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M8 15h8"/></svg></span>
+              <h3>대기업 임직원 AI 튜터링</h3>
+            </div>
+            <div class="tags"><span>삼성 계열사</span><span>포스코</span></div>
+          </div>
+          <div class="skill rv">
+            <div class="skill-top">
+              <span class="skill-ic"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="19" cy="18" r="2"/></svg></span>
+              <h3>AI × 문화예술 융합 교육</h3>
+            </div>
+            <div class="tags"><span>안산문화재단</span><span>안산 예술의전당</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CAREER ================= -->
+    <section class="section" id="career">
+      <div class="wrap">
+        <p class="eyebrow"><span class="idx">09</span> Career</p>
+        <h2 class="h2">경력</h2>
+        <div class="timeline">
+          <div class="titem now rv">
+            <span class="yr">2026</span>
+            <div class="body">
+              <h3>삼성전자 스마트시티 2캠퍼스 AX부문 · 기술 튜터</h3>
+              <p>S사 AX부문 임직원 대상 AI 교육 진행 (2026년 5월 워크숍 기술 튜터)</p>
+              <div class="tags"><span>S사</span><span>AX부문</span></div>
+            </div>
+          </div>
+          <div class="titem now rv">
+            <span class="yr">2026</span>
+            <div class="body">
+              <h3>포스코 임원 대상 AI 튜터</h3>
+              <p>임원진을 대상으로 한 AI 활용 역량 강의 진행, CODEX · P-GPT 실습, 생성형 AI 프롬프트 고도화</p>
+              <div class="tags"><span>CODEX</span><span>P-GPT</span><span>프롬프트 고도화</span></div>
+            </div>
+          </div>
+          <div class="titem now rv">
+            <span class="yr">2026</span>
+            <div class="body">
+              <h3>수원 삼성전자 보직자 교육 · AI 튜터</h3>
+              <p>보직자 대상 AI 실무 교육 담당, GEMINI · NOTEBOOK LM · CODEX 실습</p>
+              <div class="tags"><span>GEMINI</span><span>NOTEBOOK LM</span><span>CODEX</span></div>
+            </div>
+          </div>
+          <div class="titem now rv">
+            <span class="yr">2026</span>
+            <div class="body">
+              <h3>삼성금융연수원 출강</h3>
+              <p>금융 계열사 임직원 대상 AI 교육, CLAUDE CODE 실습</p>
+              <div class="tags"><span>CLAUDE CODE</span></div>
+            </div>
+          </div>
+          <div class="titem now rv">
+            <span class="yr">2026</span>
+            <div class="body">
+              <h3>삼성생명 · 삼성화재 · 삼성물산 · S사 AI 튜터</h3>
+              <p>계열사 임직원 대상 AI 실무 튜터링, CLAUDE CODE 실습</p>
+              <div class="tags"><span>CLAUDE CODE</span></div>
+            </div>
+          </div>
+          <div class="titem now rv">
+            <span class="yr">2026</span>
+            <div class="body">
+              <h3>삼성전자 MX 사업부 AI 사내교육 보조강사</h3>
+              <p>생성형 AI 실무 및 멀티에이전트 오케스트레이션 강의·실습 서포트, 임직원 눈높이에 맞춘 AI 아키텍처 멘토링</p>
+              <div class="tags"><span>멀티에이전트</span></div>
+            </div>
+          </div>
+          <div class="titem rv">
+            <span class="yr">2024 — 2026</span>
+            <div class="body">
+              <h3>서울시 민간축제 디지털 아트 디렉터</h3>
+              <p>Claude·Canva AI 기반 생성형 AI 이미지 제작 및 디자인 총괄, 축제 대표 포스터 제작</p>
+              <div class="tags"><span>Claude</span><span>Canva</span></div>
+            </div>
+          </div>
+          <div class="titem rv">
+            <span class="yr">2024 — 2026</span>
+            <div class="body">
+              <h3>〈술술 풀리는 A.I 축제〉 총감독</h3>
+              <p>서울시 민간축제. 생성형 AI 콘텐츠와 실제 로봇(인공지능 탱크로봇, 알파미니 로봇, 블록코딩 기반 자율주행 로봇), 드론쇼, VR 체험을 결합한 하이브리드 축제 기획·운영. 회를 거듭하며 강북구를 대표하는 AI 축제 브랜드로 자리매김</p>
+              <div class="tags"><span>강북구 최초 AI FESTIVAL</span><span>3년 연속</span><span>서울시 민간축제</span><span>로봇 · 드론 · VR</span></div>
+            </div>
+          </div>
+          <div class="titem rv">
+            <span class="yr">2023</span>
+            <div class="body">
+              <h3>안산문화재단(안산 예술의전당) 'AI 디지털 스마트 공연 제작 프로젝트' 교육강사</h3>
+              <p>안산 예술의전당에서 초·중등학생 대상 AI 기술과 문화예술을 융합한 스마트 공연 제작 과정 지도 및 시연</p>
+              <div class="tags"><span>안산문화재단</span><span>안산 예술의전당</span></div>
+            </div>
+          </div>
+        </div>
+        <p class="career-note">삼성·포스코 관련 경력은 모두 2026년 기업 교육 출강·튜터링·보조강사 실적이며, 해당 기업의 소속 재직 경력이 아닙니다.</p>
+      </div>
+    </section>
+
+    <!-- ================= PRESS ================= -->
+    <section class="section" id="press">
+      <div class="wrap">
+        <p class="eyebrow"><span class="idx">10</span> Press</p>
+        <h2 class="h2">언론에 소개된 기록</h2>
+        <div class="press">
+          <a class="press-item rv" href="http://www.simin119.com/news/articleView.html?idxno=64476" target="_blank" rel="noopener">
+            <span class="outlet">시민포커스</span>
+            <span class="press-title">인공지능과 예술의 만남… '술술 풀리는 A.I 축제' 우이동에서 열린다 <span class="date">2025.05.17</span></span>
+            <span class="arrow">↗</span>
+          </a>
+          <a class="press-item rv" href="http://www.kjc24.co.kr/news/articleView.html?idxno=7278" target="_blank" rel="noopener">
+            <span class="outlet">한국저널</span>
+            <span class="press-title">신사임당, 술술 풀리는 A.I 축제 성황리에 마쳐 <span class="date">2024.06.22</span></span>
+            <span class="arrow">↗</span>
+          </a>
+          <a class="press-item rv" href="https://www.globalnewsagency.kr/news/articleView.html?idxno=333216" target="_blank" rel="noopener">
+            <span class="outlet">글로벌뉴스통신</span>
+            <span class="press-title">예창신사임당 주관 '술술 풀리는 A.I. 지역 축제' 22일 개최 <span class="date">2024.06.10</span></span>
+            <span class="arrow">↗</span>
+          </a>
+          <a class="press-item rv" href="http://www.kjc24.co.kr/news/articleView.html?idxno=7227" target="_blank" rel="noopener">
+            <span class="outlet">한국저널</span>
+            <span class="press-title">예창신사임당, '술술 풀리는 A.I 지역 축제' 개최 <span class="date">2024.06.02</span></span>
+            <span class="arrow">↗</span>
+          </a>
+          <a class="press-item rv" href="http://www.iwellbeing.net/2021/bbs/board.php?bo_table=m10&amp;wr_id=21465" target="_blank" rel="noopener">
+            <span class="outlet">웰빙뉴스</span>
+            <span class="press-title">'술술 풀리는 A.I 축제' 관련 보도 <span class="date">기사 보기</span></span>
+            <span class="arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section" id="faq">
+      <div class="wrap">
+        <p class="eyebrow"><span class="idx">11</span> FAQ</p>
+        <h2 class="h2">강의 문의 전에 자주 묻는 것들</h2>
+        <div class="faq" id="faqList">
+          <details>
+            <summary><span class="q-mark">Q1</span><span class="q-text">출강 가능 지역이 어떻게 되나요?</span><span class="plus"></span></summary>
+            <div class="a">전국 어디든 출강 가능합니다. 수도권은 물론 지방 사업장·연수원도 문제없이 진행하고 있습니다.</div>
+          </details>
+          <details>
+            <summary><span class="q-mark">Q2</span><span class="q-text">최소·최대 인원은 몇 명인가요?</span><span class="plus"></span></summary>
+            <div class="a">1:1 개인 튜터링부터 가능하며, 실습형 강의는 80~100명 규모까지 진행해 왔습니다. 인원에 따라 실습 방식과 조교 운영을 다르게 설계합니다.</div>
+          </details>
+          <details>
+            <summary><span class="q-mark">Q3</span><span class="q-text">온라인으로도 진행할 수 있나요?</span><span class="plus"></span></summary>
+            <div class="a">가능합니다. 실시간 화상 강의로 진행하며, 화면 공유 기반 실습과 개별 피드백까지 오프라인과 동일하게 운영합니다.</div>
+          </details>
+          <details>
+            <summary><span class="q-mark">Q4</span><span class="q-text">실습 준비물이 있나요?</span><span class="plus"></span></summary>
+            <div class="a">수강생 개인 노트북이 필요합니다. 실습에 사용하는 AI 도구(Claude, Gemini, Codex, NotebookLM, Canva 등)는 강의 목적과 조직 환경에 맞춰 선정하며, 계정 준비 방법은 사전에 안내해 드립니다.</div>
+          </details>
+          <details>
+            <summary><span class="q-mark">Q5</span><span class="q-text">강의료는 어떻게 되나요?</span><span class="plus"></span></summary>
+            <div class="a">교육 대상, 인원, 시간, 진행 방식에 따라 달라집니다. 문의를 남겨주시면 내용을 확인한 뒤 안내해 드립니다.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VISION ================= -->
+    <section class="vision" id="vision" data-nav="Vision">
+      <div class="wrap">
+        <div class="vision-inner">
+          <div class="mark" aria-hidden="true">&ldquo;</div>
+          <blockquote>저는 AI를 가르치지 않습니다.<br>AI로 무엇을 할 수 있는지를 가르칩니다.</blockquote>
+          <p>도구는 계속 바뀝니다. 바뀌지 않는 것은 무엇을 만들고 싶은가에 대한 질문입니다. 저는 그 질문에서 시작하는 교육을 합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact">
+      <div class="wrap">
+        <p class="eyebrow"><span class="idx">12</span> Contact</p>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>조직에 맞는 AI 교육,<br>함께 설계하겠습니다</h3>
+            <p>임원 대상 AI 튜터링부터 실무진 실습 교육, 문화예술 융합 프로그램까지. 조직의 상황에 맞춰 커리큘럼을 설계해 드립니다.</p>
+            <div class="contact-actions">
+              <button class="btn" type="button" data-inquiry>
+                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5zM3.5 6.8 12 13l8.5-6.2"/></svg>
+                강의 문의하기
+              </button>
+              <a class="btn ghost" href="https://instagram.com/hyuk_sang_" target="_blank" rel="noopener">인스타그램 DM</a>
+            </div>
+          </div>
+
+          <div class="contact-list">
+            <button class="contact-row" id="emailCopy" type="button" aria-label="이메일 주소 복사">
+              <span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg></span>
+              <span class="val">dbgurtkd@nate.com</span>
+              <span class="hint">복사하기</span>
+            </button>
+            <a class="contact-row" href="https://instagram.com/hyuk_sang_" target="_blank" rel="noopener">
+              <span class="ic"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17" cy="7" r="1"/></svg></span>
+              <span class="val">@hyuk_sang_</span>
+              <span class="hint">인스타그램 ↗</span>
+            </a>
+            <a class="contact-row" href="https://youtube.com/channel/UC8gwN4SkHT_Qf6HXMu3nZrQ" target="_blank" rel="noopener">
+              <span class="ic"><svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.5 9.5v5l4.5-2.5z" fill="currentColor" stroke="none"/></svg></span>
+              <span class="val">예술창작집단 신사임당</span>
+              <span class="hint">유튜브 ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-top">
+        <span class="foot-brand">유혁상 — AI CREATOR</span>
+        <nav class="foot-links" aria-label="푸터 링크">
+          <a href="#programs">강의</a>
+          <a href="#highlights">사례</a>
+          <a href="#career">경력</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">연락처</a>
+        </nav>
+      </div>
+      <div class="foot-copy">
+        <p>© 2026 유혁상 (You Hyuk Sang). AI CREATOR. All rights reserved.</p>
+        <p>본 페이지에 수록된 모든 텍스트·이미지·포스터·공연 저작물의 저작권은 유혁상에게 있으며, 무단 복제 및 재배포를 금합니다.<br>
+          All text, images, posters, and creative works on this page are the copyright of You Hyuk Sang. Unauthorized reproduction or redistribution is prohibited.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="totop" id="toTop" type="button" aria-label="맨 위로">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <!-- Lightbox -->
+  <div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="이미지 확대 보기">
+    <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="닫기">&times;</button>
+    <button class="lb-btn lb-nav lb-prev" id="lbPrev" type="button" aria-label="이전 이미지">&#8249;</button>
+    <button class="lb-btn lb-nav lb-next" id="lbNext" type="button" aria-label="다음 이미지">&#8250;</button>
+    <div class="lb-stage" id="lbStage">
+      <img id="lbImg" src="" alt="" />
+    </div>
+    <div class="lb-bar">
+      <div class="lb-tools">
+        <button class="lb-btn" id="lbOut" type="button" aria-label="축소">&minus;</button>
+        <button class="lb-btn" id="lbIn" type="button" aria-label="확대">+</button>
+      </div>
+      <p class="lb-cap" id="lbCap"></p>
+      <span class="lb-count" id="lbCount"></span>
+    </div>
+    <span class="lb-hint">ESC 닫기 · ← → 이동 · 이미지 드래그로 이동</span>
+  </div>
+
+  <!-- Video modal -->
+  <div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-label="제3회 술술 풀리는 A.I 축제 스케치 영상">
+    <div class="modal-inner">
+      <button class="modal-close" id="videoClose" type="button" aria-label="닫기">&times;</button>
+      <div class="ratio"><iframe id="videoFrame" src="" title="제3회 술술 풀리는 A.I 축제 스케치 영상" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      <a class="modal-out" href="https://www.youtube.com/watch?v=JiM-oZEq188" target="_blank" rel="noopener">재생이 안 되면 유튜브에서 보기 ↗</a>
+    </div>
+  </div>
+
+  <!-- Inquiry dialog -->
+  <div class="dialog" id="inquiry" role="dialog" aria-modal="true" aria-labelledby="inqTitle">
+    <div class="dialog-inner">
+      <button class="dialog-close" type="button" data-inquiry-close aria-label="닫기">&times;</button>
+      <h3 id="inqTitle">강의 문의하기</h3>
+      <p class="lead">아래 내용을 남겨 주시면, 메일 앱으로 문의 메일이 열립니다. 보내주신 내용은 확인 후 회신드립니다.</p>
+      <form class="form" id="inqForm">
+        <div class="field">
+          <label for="fName">성함 <b>*</b></label>
+          <input id="fName" name="name" type="text" required autocomplete="name" placeholder="홍길동" />
+        </div>
+        <div class="field">
+          <label for="fCompany">소속</label>
+          <input id="fCompany" name="company" type="text" autocomplete="organization" placeholder="회사 / 부서" />
+        </div>
+        <div class="field full">
+          <label for="fEmail">회신 받을 이메일 <b>*</b></label>
+          <input id="fEmail" name="email" type="email" required autocomplete="email" placeholder="name@company.com" />
+        </div>
+        <div class="field">
+          <label for="fAudience">교육 대상</label>
+          <input id="fAudience" name="audience" type="text" placeholder="임원, 실무진 등" />
+        </div>
+        <div class="field">
+          <label for="fHead">인원</label>
+          <input id="fHead" name="headcount" type="text" placeholder="예: 30명" />
+        </div>
+        <div class="field">
+          <label for="fDate">희망 일정</label>
+          <input id="fDate" name="schedule" type="text" placeholder="예: 12월 둘째 주, 3시간" />
+        </div>
+        <div class="field">
+          <label for="fMode">진행 방식</label>
+          <select id="fMode" name="mode">
+            <option value="">선택해 주세요</option>
+            <option value="오프라인">오프라인</option>
+            <option value="온라인">온라인</option>
+            <option value="협의 후 결정">협의 후 결정</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label for="fMsg">문의 내용</label>
+          <textarea id="fMsg" name="message" placeholder="교육 목적이나 궁금한 점을 자유롭게 적어주세요."></textarea>
+        </div>
+        <div class="form-foot">
+          <span class="form-note">입력하신 정보는 강의 문의 답변에만 사용합니다.</span>
+          <button class="btn" type="submit">메일로 문의 보내기</button>
+        </div>
+        <p class="form-status" id="inqStatus" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">이메일 주소가 복사되었습니다</div>
+
+  <script>
+  (function () {
+    'use strict';
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    /* ---------- header / progress / to-top ---------- */
+    var topbar = document.getElementById('topbar');
+    var progress = document.getElementById('progress');
+    var toTop = document.getElementById('toTop');
+
+    function onScroll() {
+      var y = window.scrollY || document.documentElement.scrollTop;
+      topbar.classList.toggle('scrolled', y > 8);
+      toTop.classList.toggle('show', y > 600);
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      progress.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    toTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+    });
+
+    /* ---------- mobile menu ---------- */
+    var burger = document.getElementById('burger');
+    var menu = document.getElementById('mobileMenu');
+    function closeMenu() {
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+      burger.setAttribute('aria-label', '메뉴 열기');
+      document.body.classList.remove('is-locked');
+    }
+    burger.addEventListener('click', function () {
+      var open = menu.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+      document.body.classList.toggle('is-locked', open);
+    });
+    menu.addEventListener('click', function (e) { if (e.target.closest('a')) closeMenu(); });
+
+    /* ---------- reveal ---------- */
+    var rvs = [].slice.call(document.querySelectorAll('.rv'));
+    var stats = [].slice.call(document.querySelectorAll('.stat'));
+    if ('IntersectionObserver' in window && !reduce) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) {
+            en.target.classList.add('in');
+            io.unobserve(en.target);
+          }
+        });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+      rvs.forEach(function (el) { io.observe(el); });
+      stats.forEach(function (el) { io.observe(el); });
+    } else {
+      rvs.forEach(function (el) { el.classList.add('in'); });
+      stats.forEach(function (el) { el.classList.add('in'); });
+    }
+
+    /* ---------- active nav ---------- */
+    var navLinks = [].slice.call(document.querySelectorAll('.nav a'));
+    var targets = navLinks.map(function (a) { return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+    if ('IntersectionObserver' in window && targets.length) {
+      var navIo = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) {
+            navLinks.forEach(function (a) {
+              a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+            });
+          }
+        });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      targets.forEach(function (t) { navIo.observe(t); });
+    }
+
+    /* ---------- program filter ---------- */
+    var filterBtns = [].slice.call(document.querySelectorAll('.filter-btn'));
+    var cards = [].slice.call(document.querySelectorAll('#programGrid .program'));
+    filterBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var key = btn.getAttribute('data-filter');
+        filterBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle('on', on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        cards.forEach(function (card) {
+          var show = key === 'all' || card.getAttribute('data-track') === key;
+          card.style.display = show ? '' : 'none';
+        });
+      });
+    });
+
+    /* ---------- mini lesson ---------- */
+    var LESSON = {
+      before: '회의록 요약해줘.',
+      after: '너는 품질팀 업무 보조야. 아래 회의록을 팀장 보고용으로 요약해줘.\n\n- 결정 사항, 담당자, 마감일은 표로 정리\n- 미결 안건은 3줄 이내로 따로 정리\n- 회의록에 없는 내용은 추측하지 말고 "확인 필요"로 표시'
+    };
+    var lessonText = document.getElementById('lessonText');
+    var points = document.getElementById('points');
+    var tabs = [].slice.call(document.querySelectorAll('[data-lesson]'));
+    var timer = null;
+
+    function typeLesson(text) {
+      clearInterval(timer);
+      if (reduce) { lessonText.textContent = text; return; }
+      lessonText.textContent = '';
+      var i = 0;
+      timer = setInterval(function () {
+        i += 2;
+        lessonText.textContent = text.slice(0, i);
+        if (i >= text.length) { clearInterval(timer); lessonText.textContent = text; }
+      }, 16);
+    }
+    tabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        var key = tab.getAttribute('data-lesson');
+        tabs.forEach(function (t) {
+          var on = t === tab;
+          t.classList.toggle('on', on);
+          t.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        points.classList.toggle('show', key === 'after');
+        typeLesson(LESSON[key]);
+      });
+    });
+    typeLesson(LESSON.before);
+
+    /* ---------- FAQ: one open at a time ---------- */
+    var faqItems = [].slice.call(document.querySelectorAll('#faqList details'));
+    faqItems.forEach(function (d) {
+      d.addEventListener('toggle', function () {
+        if (d.open) faqItems.forEach(function (o) { if (o !== d) o.open = false; });
+      });
+    });
+
+    /* ---------- email copy ---------- */
+    var EMAIL = 'dbgurtkd@nate.com';
+    var toast = document.getElementById('toast');
+    var toastTimer;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+    }
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        return navigator.clipboard.writeText(text);
+      }
+      return new Promise(function (resolve, reject) {
+        try {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          resolve();
+        } catch (err) { reject(err); }
+      });
+    }
+    document.getElementById('emailCopy').addEventListener('click', function () {
+      copyText(EMAIL).then(function () {
+        showToast('이메일 주소가 복사되었습니다');
+        this.querySelector('.hint').textContent = '복사됨';
+      }.bind(this)).catch(function () {
+        showToast('복사가 안 되면 ' + EMAIL + ' 로 보내주세요');
+      });
+    });
+
+    /* ---------- lightbox ---------- */
+    var zoomSources = [].slice.call(document.querySelectorAll('[data-zoom]'));
+    var lb = document.getElementById('lightbox');
+    var lbImg = document.getElementById('lbImg');
+    var lbCap = document.getElementById('lbCap');
+    var lbCount = document.getElementById('lbCount');
+    var lbStage = document.getElementById('lbStage');
+    var lbIndex = 0;
+    var scale = 1, tx = 0, ty = 0, dragging = false, startX = 0, startY = 0, moved = false;
+
+    function applyTransform() {
+      lbImg.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + scale + ')';
+    }
+    function resetZoom() {
+      scale = 1; tx = 0; ty = 0; moved = false;
+      lbImg.classList.remove('zoomed');
+      applyTransform();
+    }
+    function showSlide(i) {
+      if (!zoomSources.length) return;
+      lbIndex = (i + zoomSources.length) % zoomSources.length;
+      var src = zoomSources[lbIndex];
+      lbImg.src = src.getAttribute('src');
+      lbImg.alt = src.getAttribute('alt') || '';
+      lbCap.textContent = src.getAttribute('data-cap') || src.getAttribute('alt') || '';
+      lbCount.textContent = (lbIndex + 1) + ' / ' + zoomSources.length;
+      resetZoom();
+    }
+    function openLb(el) {
+      var i = zoomSources.indexOf(el);
+      showSlide(i < 0 ? 0 : i);
+      lb.classList.add('open');
+      document.body.classList.add('is-locked');
+    }
+    function closeLb() {
+      lb.classList.remove('open');
+      document.body.classList.remove('is-locked');
+      resetZoom();
+    }
+    zoomSources.forEach(function (el) {
+      el.addEventListener('click', function () { openLb(el); });
+    });
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    document.getElementById('lbPrev').addEventListener('click', function () { showSlide(lbIndex - 1); });
+    document.getElementById('lbNext').addEventListener('click', function () { showSlide(lbIndex + 1); });
+    lb.addEventListener('click', function (e) {
+      if (e.target === lb || e.target === lbStage) closeLb();
+    });
+    document.getElementById('lbIn').addEventListener('click', function () {
+      scale = Math.min(scale + 0.5, 4); lbImg.classList.add('zoomed'); applyTransform();
+    });
+    document.getElementById('lbOut').addEventListener('click', function () {
+      scale = Math.max(scale - 0.5, 1);
+      if (scale === 1) { tx = 0; ty = 0; lbImg.classList.remove('zoomed'); }
+      applyTransform();
+    });
+    lbImg.addEventListener('dblclick', function () {
+      if (scale === 1) { scale = 2; lbImg.classList.add('zoomed'); }
+      else { scale = 1; tx = 0; ty = 0; lbImg.classList.remove('zoomed'); }
+      applyTransform();
+    });
+    lbImg.addEventListener('pointerdown', function (e) {
+      if (scale === 1) return;
+      dragging = true; moved = false;
+      startX = e.clientX - tx; startY = e.clientY - ty;
+      lbImg.setPointerCapture(e.pointerId);
+    });
+    lbImg.addEventListener('pointermove', function (e) {
+      if (!dragging) return;
+      moved = true;
+      tx = e.clientX - startX; ty = e.clientY - startY;
+      applyTransform();
+    });
+    lbImg.addEventListener('pointerup', function (e) {
+      dragging = false;
+      try { lbImg.releasePointerCapture(e.pointerId); } catch (err) {}
+    });
+    /* swipe when not zoomed */
+    var touchStartX = null;
+    lbStage.addEventListener('touchstart', function (e) {
+      if (scale === 1 && e.touches.length === 1) touchStartX = e.touches[0].clientX;
+    }, { passive: true });
+    lbStage.addEventListener('touchend', function (e) {
+      if (touchStartX === null) return;
+      var dx = e.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(dx) > 45) showSlide(lbIndex + (dx < 0 ? 1 : -1));
+      touchStartX = null;
+    }, { passive: true });
+
+    /* ---------- video modal ---------- */
+    var vModal = document.getElementById('videoModal');
+    var vFrame = document.getElementById('videoFrame');
+    function openVideo(id) {
+      vFrame.src = 'https://www.youtube.com/embed/' + id + '?autoplay=1&rel=0';
+      vModal.classList.add('open');
+      document.body.classList.add('is-locked');
+    }
+    function closeVideo() {
+      vModal.classList.remove('open');
+      vFrame.src = '';
+      document.body.classList.remove('is-locked');
+    }
+    [].slice.call(document.querySelectorAll('[data-video]')).forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        openVideo(a.getAttribute('data-video'));
+      });
+    });
+    document.getElementById('videoClose').addEventListener('click', closeVideo);
+    vModal.addEventListener('click', function (e) { if (e.target === vModal) closeVideo(); });
+
+    /* ---------- inquiry dialog ---------- */
+    var dlg = document.getElementById('inquiry');
+    var form = document.getElementById('inqForm');
+    var statusEl = document.getElementById('inqStatus');
+    var lastFocus = null;
+
+    function openInquiry(opts) {
+      lastFocus = document.activeElement;
+      dlg.classList.add('open');
+      document.body.classList.add('is-locked');
+      statusEl.textContent = '';
+      if (opts && opts.program) {
+        if (opts.audience) document.getElementById('fAudience').value = opts.audience;
+        document.getElementById('fMsg').value = '문의 과정: ' + opts.program + '\n\n';
+      }
+      setTimeout(function () { document.getElementById('fName').focus(); }, 60);
+    }
+    function closeInquiry() {
+      dlg.classList.remove('open');
+      document.body.classList.remove('is-locked');
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    }
+    [].slice.call(document.querySelectorAll('[data-inquiry]')).forEach(function (b) {
+      b.addEventListener('click', function (e) {
+        e.preventDefault();
+        closeMenu();
+        openInquiry({
+          program: b.getAttribute('data-program'),
+          audience: b.getAttribute('data-audience')
+        });
+      });
+    });
+    [].slice.call(document.querySelectorAll('[data-inquiry-close]')).forEach(function (b) {
+      b.addEventListener('click', closeInquiry);
+    });
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) closeInquiry(); });
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = document.getElementById('fName').value.trim();
+      var email = document.getElementById('fEmail').value.trim();
+      if (!name || !email) {
+        statusEl.textContent = '성함과 회신 이메일을 입력해 주세요.';
+        return;
+      }
+      var company = document.getElementById('fCompany').value.trim();
+      var audience = document.getElementById('fAudience').value.trim();
+      var head = document.getElementById('fHead').value.trim();
+      var sched = document.getElementById('fDate').value.trim();
+      var mode = document.getElementById('fMode').value;
+      var msg = document.getElementById('fMsg').value.trim();
+
+      var lines = [
+        '성함: ' + name,
+        '소속: ' + (company || '-'),
+        '회신 이메일: ' + email,
+        '교육 대상: ' + (audience || '-'),
+        '인원: ' + (head || '-'),
+        '희망 일정: ' + (sched || '-'),
+        '진행 방식: ' + (mode || '-'),
+        '',
+        '문의 내용:',
+        (msg || '-')
+      ];
+      var subject = '[강의 문의] ' + (company ? company + ' · ' : '') + name;
+      var href = 'mailto:' + EMAIL
+        + '?subject=' + encodeURIComponent(subject)
+        + '&body=' + encodeURIComponent(lines.join('\n'));
+
+      statusEl.innerHTML = '메일 앱이 열립니다. 보내기 전에 내용을 확인해 주세요. 메일 앱이 없다면 <strong>' + EMAIL + '</strong> 로 같은 내용을 보내주세요.';
+      window.location.href = href;
+    });
+
+    /* ---------- keyboard ---------- */
+    document.addEventListener('keydown', function (e) {
+      if (lb.classList.contains('open')) {
+        if (e.key === 'Escape') closeLb();
+        else if (e.key === 'ArrowRight') showSlide(lbIndex + 1);
+        else if (e.key === 'ArrowLeft') showSlide(lbIndex - 1);
+      } else if (vModal.classList.contains('open')) {
+        if (e.key === 'Escape') closeVideo();
+      } else if (dlg.classList.contains('open')) {
+        if (e.key === 'Escape') closeInquiry();
+      } else if (menu.classList.contains('open')) {
+        if (e.key === 'Escape') closeMenu();
+      }
+    });
+  })();
+  </script>
+</body>
+</html>
