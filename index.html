@@ -1463,10 +1463,12 @@
     .g-shell{position:relative;background:linear-gradient(168deg,#191C24 0%,#111319 62%,#0C0E13 100%);border:1px solid rgba(20,22,27,.55);border-radius:14px;padding:13px;color:#E7E5DF;box-shadow:0 44px 90px -56px rgba(10,12,16,.85), inset 0 1px 0 rgba(255,255,255,.07)}
     .g-bar{display:flex;align-items:center;gap:9px;padding:0 3px 10px;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:11px}
     .g-bar .st-dots i{width:8px;height:8px}
-    .g-bar span{font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;color:rgba(231,229,223,.42)}
-    .g-bar .g-tag{margin-left:auto;font-size:.55rem;letter-spacing:.14em;color:rgba(159,232,180,.85);border:1px solid rgba(159,232,180,.26);padding:2px 7px;border-radius:100px;background:rgba(111,227,154,.07)}
+    .g-bar span{font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;color:rgba(231,229,223,.42);white-space:nowrap}
+    .g-bar .g-name{overflow:hidden;text-overflow:ellipsis}
+    .g-bar .g-tag{margin-left:auto;white-space:nowrap;font-size:.52rem;letter-spacing:.1em;color:rgba(159,232,180,.85);border:1px solid rgba(159,232,180,.26);padding:2px 6px;border-radius:100px;background:rgba(111,227,154,.07)}
     .g-pause{flex:none;width:26px;height:26px;display:grid;place-items:center;border-radius:5px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:rgba(231,229,223,.8);font-size:.58rem;line-height:1;letter-spacing:-.06em}
     .g-pause:hover{background:rgba(255,255,255,.11);color:#fff}
+    .g-pause svg{width:11px;height:11px;fill:currentColor;display:block}
     .g-hud{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:8px;align-items:center;margin-bottom:10px}
     .g-hud .k{display:block;font-family:var(--mono);font-size:.53rem;letter-spacing:.16em;color:rgba(231,229,223,.38)}
     .g-hud .v{display:block;margin-top:1px;font-family:var(--mono);font-size:.98rem;color:#F4F2EC;font-variant-numeric:tabular-nums;line-height:1.2}
@@ -1883,7 +1885,7 @@
           <div class="g-shell" id="tetris">
             <div class="g-bar">
               <span class="st-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <span>tetris.exe — vibe coded</span>
+              <span class="g-name">tetris.exe</span>
               <span class="g-tag">NO CODE</span>
               <button class="g-pause" type="button" id="tt-pause" aria-label="일시정지" title="일시정지">❚❚</button>
             </div>
@@ -3750,6 +3752,13 @@
       function setText(el, v) { if (el) el.textContent = String(v); }
       function announce(msg) { if (statusEl) statusEl.textContent = msg; }
       function setBtn(label) { if (startBtn) startBtn.textContent = label; }
+      function setPauseIcon(playing) {
+        if (!pauseBtn) return;
+        pauseBtn.innerHTML = playing
+          ? '<svg viewBox="0 0 12 12" aria-hidden="true"><rect x="3" y="2" width="2" height="8" rx=".6"/><rect x="7" y="2" width="2" height="8" rx=".6"/></svg>'
+          : '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.6 2.2 9.4 6l-5.8 3.8z"/></svg>';
+        pauseBtn.setAttribute('aria-label', playing ? '일시정지' : '계속하기');
+      }
       function updateHUD() {
         setText(scoreEl, score);
         setText(linesEl, lines);
@@ -4037,7 +4046,7 @@
         spawn();
         renderBoard();
         announce('테트리스를 시작했습니다. 방향키로 블록을 움직입니다.');
-        if (pauseBtn) { pauseBtn.textContent = '❚❚'; pauseBtn.setAttribute('aria-label', '일시정지'); }
+        setPauseIcon(true);
         startLoop();
       }
 
@@ -4049,7 +4058,7 @@
         setBtn('계속하기');
         showVeil('PAUSED', '일시정지', '게임판이나 아래 시작 버튼을 누르면<br>이어서 합니다.');
         announce('일시정지했습니다.');
-        if (pauseBtn) { pauseBtn.textContent = '▶'; pauseBtn.setAttribute('aria-label', '계속하기'); }
+        setPauseIcon(false);
       }
 
       function resume() {
@@ -4058,7 +4067,7 @@
         hideVeil();
         setBtn('일시정지');
         announce('이어서 합니다.');
-        if (pauseBtn) { pauseBtn.textContent = '❚❚'; pauseBtn.setAttribute('aria-label', '일시정지'); }
+        setPauseIcon(true);
         startLoop();
       }
 
@@ -4230,9 +4239,11 @@
       }
 
       resetGrid();
+      nextType = drawType();
       fitBoard();
       renderBoard();
       drawNext();
+      setPauseIcon(false);
     })();
 
     /* ---------------- vibe coding: prompt copy ---------------- */
