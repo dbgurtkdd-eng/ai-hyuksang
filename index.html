@@ -1853,6 +1853,69 @@
       </div>
     </section>
 
+    <!-- ================= VIBE CODING ================= -->
+    <section class="section" id="vibe">
+      <div class="wrap">
+        <p class="eyebrow"><span class="idx">06</span> Live Build</p>
+        <h2 class="h2">말로 시켜서 5분 만에 만드는 웹앱</h2>
+        <p class="h2-sub">코딩 없이 프롬프트로 만든 미니 게임입니다. 강의 현장에서 쓰는 그대로 — 아래에서 바로 한 판 해보세요.</p>
+
+        <div class="vibe rv">
+          <div class="vibe-copy">
+            <p class="vibe-kicker">Vibe Coding · 실습 04</p>
+            <h3>테트리스, 프롬프트 한 장으로</h3>
+            <p>HTML·CSS·자바스크립트를 한 줄도 직접 쓰지 않았습니다. 무엇을 만들지 한 문장으로 정하고, 제약 조건을 붙이고, 결과를 보고 다시 시키는 것 — 이 세 번의 대화로 아래 게임이 나왔습니다. 수강생은 강의가 끝날 때 자기 업무에 쓰는 웹앱 하나를 들고 나갑니다.</p>
+            <ol class="vsteps">
+              <li><b>만들 것을 한 문장으로</b> — “테트리스 게임을 만든다.” 기능을 나열하기 전에 결과물을 먼저 정합니다.</li>
+              <li><b>제약을 붙인다</b> — PC 방향키·모바일 터치·7종 블록·점수 저장·반응형. 빠뜨리면 다시 시켜야 합니다.</li>
+              <li><b>결과를 보고 다시 시킨다</b> — “블록이 겹치고, 모바일에서 버튼이 깨진다”처럼 화면에서 본 것을 그대로 말합니다.</li>
+            </ol>
+            <div class="vprompt">
+              <header>
+                <span>PROMPT USED</span>
+                <button class="vcopy" type="button" data-copy-vprompt>복사</button>
+              </header>
+              <p>HTML·CSS·자바스크립트 단일 파일로 테트리스를 만든다. PC 방향키와 모바일 터치 버튼을 모두 지원하고, 7종 블록 회전·줄 삭제·점수·레벨·최고 점수 저장이 들어가며 어떤 화면 폭에서도 깨지지 않는 반응형으로 짠다. 디자인은 잉크빛 배경에 블루 포인트로 맞춘다.</p>
+            </div>
+            <p class="vibe-note">PC는 방향키(← → ↓, ↑ 회전, Space 하드드롭) · 모바일은 게임 아래 버튼으로 조작합니다.</p>
+          </div>
+
+          <div class="g-shell" id="tetris">
+            <div class="g-bar">
+              <span class="st-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span>tetris.exe — vibe coded</span>
+              <span class="g-tag">NO CODE</span>
+              <button class="g-pause" type="button" id="tt-pause" aria-label="일시정지" title="일시정지">❚❚</button>
+            </div>
+            <div class="g-hud">
+              <div><span class="k">SCORE</span><span class="v" id="tt-score">0</span></div>
+              <div><span class="k">LINES</span><span class="v" id="tt-lines">0</span></div>
+              <div><span class="k">LEVEL</span><span class="v" id="tt-level">1</span></div>
+              <div class="g-next"><span class="k">NEXT</span><canvas id="tt-next" width="92" height="68" aria-label="다음 블록"></canvas></div>
+            </div>
+            <div class="g-boardWrap" id="tt-boardWrap" tabindex="0" aria-label="테트리스 게임판. 한 번 누르면 방향키로 조작할 수 있습니다.">
+              <canvas id="tt-board" width="300" height="600" role="img" aria-label="테트리스 게임판"></canvas>
+              <div class="g-veil" id="tt-veil">
+                <span class="k">VIBE CODING DEMO</span>
+                <span class="big" id="tt-veilBig">테트리스</span>
+                <span class="d" id="tt-veilD">프롬프트 한 장으로 만든 게임입니다.<br>시작을 누르면 플레이할 수 있습니다.</span>
+                <button class="g-btn" type="button" id="tt-start">▶ 시작하기</button>
+              </div>
+            </div>
+            <div class="g-pad" id="tt-pad" role="group" aria-label="테트리스 조작 버튼">
+              <button type="button" data-act="left" aria-label="왼쪽으로">←</button>
+              <button type="button" data-act="rotate" aria-label="회전">⟳</button>
+              <button type="button" data-act="right" aria-label="오른쪽으로">→</button>
+              <button type="button" data-act="down" aria-label="내리기">↓</button>
+              <button type="button" data-act="drop" aria-label="한 번에 내리기">⤓ HARD DROP</button>
+            </div>
+            <p class="g-hint">최고 점수 <span id="tt-best">0</span> · 10줄마다 판이 빨라집니다</p>
+            <p class="g-status" id="tt-status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= HIGHLIGHTS ================= -->
     <section class="section" id="highlights">
       <div class="wrap">
@@ -2084,73 +2147,10 @@
       </div>
     </section>
 
-    <!-- ================= VIBE CODING ================= -->
-    <section class="section" id="vibe">
-      <div class="wrap">
-        <p class="eyebrow"><span class="idx">06</span> Live Build</p>
-        <h2 class="h2">말로 시켜서 5분 만에 만드는 웹앱</h2>
-        <p class="h2-sub">코딩 없이 프롬프트로 만든 미니 게임입니다. 강의 현장에서 쓰는 그대로 — 아래에서 바로 한 판 해보세요.</p>
-
-        <div class="vibe rv">
-          <div class="vibe-copy">
-            <p class="vibe-kicker">Vibe Coding · 실습 04</p>
-            <h3>테트리스, 프롬프트 한 장으로</h3>
-            <p>HTML·CSS·자바스크립트를 한 줄도 직접 쓰지 않았습니다. 무엇을 만들지 한 문장으로 정하고, 제약 조건을 붙이고, 결과를 보고 다시 시키는 것 — 이 세 번의 대화로 아래 게임이 나왔습니다. 수강생은 강의가 끝날 때 자기 업무에 쓰는 웹앱 하나를 들고 나갑니다.</p>
-            <ol class="vsteps">
-              <li><b>만들 것을 한 문장으로</b> — “테트리스 게임을 만든다.” 기능을 나열하기 전에 결과물을 먼저 정합니다.</li>
-              <li><b>제약을 붙인다</b> — PC 방향키·모바일 터치·7종 블록·점수 저장·반응형. 빠뜨리면 다시 시켜야 합니다.</li>
-              <li><b>결과를 보고 다시 시킨다</b> — “블록이 겹치고, 모바일에서 버튼이 깨진다”처럼 화면에서 본 것을 그대로 말합니다.</li>
-            </ol>
-            <div class="vprompt">
-              <header>
-                <span>PROMPT USED</span>
-                <button class="vcopy" type="button" data-copy-vprompt>복사</button>
-              </header>
-              <p>HTML·CSS·자바스크립트 단일 파일로 테트리스를 만든다. PC 방향키와 모바일 터치 버튼을 모두 지원하고, 7종 블록 회전·줄 삭제·점수·레벨·최고 점수 저장이 들어가며 어떤 화면 폭에서도 깨지지 않는 반응형으로 짠다. 디자인은 잉크빛 배경에 블루 포인트로 맞춘다.</p>
-            </div>
-            <p class="vibe-note">PC는 방향키(← → ↓, ↑ 회전, Space 하드드롭) · 모바일은 게임 아래 버튼으로 조작합니다.</p>
-          </div>
-
-          <div class="g-shell" id="tetris">
-            <div class="g-bar">
-              <span class="st-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <span>tetris.exe — vibe coded</span>
-              <span class="g-tag">NO CODE</span>
-              <button class="g-pause" type="button" id="tt-pause" aria-label="일시정지" title="일시정지">❚❚</button>
-            </div>
-            <div class="g-hud">
-              <div><span class="k">SCORE</span><span class="v" id="tt-score">0</span></div>
-              <div><span class="k">LINES</span><span class="v" id="tt-lines">0</span></div>
-              <div><span class="k">LEVEL</span><span class="v" id="tt-level">1</span></div>
-              <div class="g-next"><span class="k">NEXT</span><canvas id="tt-next" width="92" height="68" aria-label="다음 블록"></canvas></div>
-            </div>
-            <div class="g-boardWrap" id="tt-boardWrap" tabindex="0" aria-label="테트리스 게임판. 한 번 누르면 방향키로 조작할 수 있습니다.">
-              <canvas id="tt-board" width="300" height="600" role="img" aria-label="테트리스 게임판"></canvas>
-              <div class="g-veil" id="tt-veil">
-                <span class="k">VIBE CODING DEMO</span>
-                <span class="big" id="tt-veilBig">테트리스</span>
-                <span class="d" id="tt-veilD">프롬프트 한 장으로 만든 게임입니다.<br>시작을 누르면 플레이할 수 있습니다.</span>
-                <button class="g-btn" type="button" id="tt-start">▶ 시작하기</button>
-              </div>
-            </div>
-            <div class="g-pad" id="tt-pad" role="group" aria-label="테트리스 조작 버튼">
-              <button type="button" data-act="left" aria-label="왼쪽으로">←</button>
-              <button type="button" data-act="rotate" aria-label="회전">⟳</button>
-              <button type="button" data-act="right" aria-label="오른쪽으로">→</button>
-              <button type="button" data-act="down" aria-label="내리기">↓</button>
-              <button type="button" data-act="drop" aria-label="한 번에 내리기">⤓ HARD DROP</button>
-            </div>
-            <p class="g-hint">최고 점수 <span id="tt-best">0</span> · 10줄마다 판이 빨라집니다</p>
-            <p class="g-status" id="tt-status" aria-live="polite"></p>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- ================= ABOUT ================= -->
     <section class="section" id="about">
       <div class="wrap">
-        <p class="eyebrow"><span class="idx">07</span> About Me</p>
+        <p class="eyebrow"><span class="idx">08</span> About Me</p>
         <div class="about-grid">
           <div class="about-side">
             <h2 class="h2">AI를 가르치기 전에,<br>사람의 언어를 먼저 배웠습니다</h2>
@@ -2176,7 +2176,7 @@
     <!-- ================= EXPERTISE ================= -->
     <section class="section" id="expertise">
       <div class="wrap">
-        <p class="eyebrow"><span class="idx">08</span> Expertise</p>
+        <p class="eyebrow"><span class="idx">09</span> Expertise</p>
         <h2 class="h2">가르치는 것, 만드는 것</h2>
         <div class="skills" data-stagger>
           <div class="skill rv">
@@ -2228,7 +2228,7 @@
     <!-- ================= CAREER ================= -->
     <section class="section" id="career">
       <div class="wrap">
-        <p class="eyebrow"><span class="idx">09</span> Career</p>
+        <p class="eyebrow"><span class="idx">10</span> Career</p>
         <h2 class="h2">경력</h2>
         <div class="ctabs" id="careerTabs" role="group" aria-label="경력 분야 선택">
           <button class="ctab on" type="button" data-cat="all" aria-pressed="true">전체 <span>10</span></button>
@@ -2324,7 +2324,7 @@
     <!-- ================= PRESS ================= -->
     <section class="section" id="press">
       <div class="wrap">
-        <p class="eyebrow"><span class="idx">10</span> Press</p>
+        <p class="eyebrow"><span class="idx">11</span> Press</p>
         <h2 class="h2">언론에 소개된 기록</h2>
         <div class="press">
           <a class="press-item rv" href="http://www.simin119.com/news/articleView.html?idxno=64476" target="_blank" rel="noopener">
@@ -2359,7 +2359,7 @@
     <!-- ================= FAQ ================= -->
     <section class="section" id="faq">
       <div class="wrap">
-        <p class="eyebrow"><span class="idx">11</span> FAQ</p>
+        <p class="eyebrow"><span class="idx">12</span> FAQ</p>
         <h2 class="h2">강의 문의 전에 자주 묻는 것들</h2>
         <div class="faq" id="faqList">
           <details>
@@ -2400,7 +2400,7 @@
     <!-- ================= CONTACT ================= -->
     <section class="section" id="contact">
       <div class="wrap">
-        <p class="eyebrow"><span class="idx">12</span> Contact</p>
+        <p class="eyebrow"><span class="idx">13</span> Contact</p>
         <div class="contact-grid">
           <div class="contact-card">
             <h3>조직에 맞는 AI 교육,<br>함께 설계하겠습니다</h3>
