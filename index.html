@@ -936,12 +936,12 @@
       color:var(--accent);
     }
     .hl-kicker::before{content:"";width:18px;height:1px;background:var(--accent);flex:none}
-    .hl.feature.semco{grid-template-columns:.82fr 1.18fr}
-    .hl.feature.semco .hl-media{aspect-ratio:1/1.2;min-height:0;height:auto}
-    .hl.feature.semco .hl-media img{object-position:50% 44%}
+    .hl.feature.electro{grid-template-columns:.82fr 1.18fr}
+    .hl.feature.electro .hl-media{aspect-ratio:1/1.2;min-height:0;height:auto}
+    .hl.feature.electro .hl-media img{object-position:50% 44%}
     .hl.third .hl-panel .panel-sub{line-height:1.55;word-break:keep-all}
-    .hl.feature.semco .hl-body{padding:34px clamp(24px,3.2vw,40px)}
-    .hl.feature.semco .hl-body h3{margin-top:14px}
+    .hl.feature.electro .hl-body{padding:34px clamp(24px,3.2vw,40px)}
+    .hl.feature.electro .hl-body h3{margin-top:14px}
     .hl-facts{
       display:grid;grid-template-columns:repeat(2,1fr);gap:14px 18px;
       margin-top:22px;padding-top:20px;border-top:1px solid var(--line-soft);
@@ -949,7 +949,7 @@
     .hl-facts div{display:flex;flex-direction:column;gap:2px}
     .hl-facts dt{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
     .hl-facts dd{margin:0;font-family:var(--serif);font-size:1.02rem;color:var(--ink);letter-spacing:-0.02em;line-height:1.45}
-    .hl.feature.semco .tags{margin-top:18px}
+    .hl.feature.electro .tags{margin-top:18px}
 
     /* ============================================================
        Interaction — client chips / tilt / magnetic / flash
@@ -1265,10 +1265,10 @@
       .hl-grid{grid-template-columns:repeat(2,1fr)}
       .hl.feature{grid-column:span 2;grid-template-columns:1fr}
       .hl.feature .hl-media{min-height:0;aspect-ratio:16/10}
-      .hl.feature.semco{grid-template-columns:1fr}
-      .hl.feature.semco .hl-media{aspect-ratio:auto;background:var(--paper-2);display:flex;align-items:center;justify-content:center;padding:22px}
-      .hl.feature.semco .hl-media img{width:min(78%,330px);aspect-ratio:4/5;height:auto;border:1px solid var(--line)}
-      .hl.feature.semco .hl-media .zoom-eyebrow{left:14px;bottom:14px}
+      .hl.feature.electro{grid-template-columns:1fr}
+      .hl.feature.electro .hl-media{aspect-ratio:auto;background:var(--paper-2);display:flex;align-items:center;justify-content:center;padding:22px}
+      .hl.feature.electro .hl-media img{width:min(78%,330px);aspect-ratio:4/5;height:auto;border:1px solid var(--line)}
+      .hl.feature.electro .hl-media .zoom-eyebrow{left:14px;bottom:14px}
       .hl.feature .hl-body{padding:26px 26px 28px}
       .hl.third,.hl.half{grid-column:span 1}
       .hl.half .hl-media,.hl.third .hl-media{aspect-ratio:16/11}
@@ -1434,7 +1434,7 @@
         <div class="clients">
           <span class="lbl">출강 기업</span>
           <div class="items">
-            <button class="client" type="button" data-target="#hl-semco" aria-label="삼성전기 하이라이트 보기">삼성전기</button>
+            <button class="client" type="button" data-target="#hl-electro" aria-label="삼성전기 하이라이트 보기">삼성전기</button>
             <button class="client" type="button" data-target="#hl-smartcity" aria-label="삼성전자 하이라이트 보기">삼성전자</button>
             <button class="client" type="button" data-target="#hl-samsung" aria-label="삼성 계열사 하이라이트 보기">삼성생명</button>
             <button class="client" type="button" data-target="#hl-samsung" aria-label="삼성 계열사 하이라이트 보기">삼성화재</button>
@@ -1632,13 +1632,13 @@
         <p class="h2-sub">기업 교육의 현장과, AI로 만든 축제·공연의 기록입니다. 이미지를 누르면 크게 볼 수 있습니다.</p>
 
         <div class="hl-grid" data-stagger>
-          <article class="hl feature semco rv tiltable" id="hl-semco">
+          <article class="hl feature electro rv tiltable" id="hl-electro">
             <div class="hl-media">
-              <img src="./assets/samsung-semco-badge.jpg" alt="삼성전기 출입증 — 유혁상 · 멀티캠퍼스" width="1200" height="1500" loading="lazy" data-zoom data-cap="삼성전기 출입증 · 멀티캠퍼스" />
+              <img src="./assets/samsung-electro-badge.jpg" alt="삼성전기 출입증 — 유혁상 · 멀티캠퍼스" width="1200" height="1500" loading="lazy" data-zoom data-cap="삼성전기 출입증 · 멀티캠퍼스" />
               <span class="zoom-eyebrow">누르면 크게 보기</span>
             </div>
             <div class="hl-body">
-              <span class="hl-kicker">삼성전기 · SAMSUNG SEMCO</span>
+              <span class="hl-kicker">삼성전기 · 멀티캠퍼스</span>
               <h3>삼성전기 전 임직원 약 7,000명,<br>4개월의 AI 교육</h3>
               <p>멀티캠퍼스를 통해 삼성전기 전 임직원(약 7,000명 규모)을 대상으로 4개월간 진행된 AI 교육에 강사로 참여했습니다. 한 사람의 업무가 아니라 조직 전체의 일하는 방식을 바꾸는 규모의 교육이었습니다.</p>
               <dl class="hl-facts">
